@@ -2,7 +2,7 @@
 
 - id: doi:10.1109/TC.2026.3715854
   title: 'Miresga: Achieving High-Performance and Reliable Layer-7 Load Balancing
-    with Programmable Switches'
+    With Programmable Switches'
   authors:
   - Xiaoyi Shi
   - Ying Liu
@@ -12,7 +12,7 @@
   - Rongbang Wu
   - Jinlong E
   publisher: IEEE Transactions on Computers
-  date: '2026-01-01'
+  date: '2026-10-01'
   link: https://doi.org/hccssw
   orcid: 0009-0009-5310-3920
   plugin: orcid.py
