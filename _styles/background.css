@@ -17,6 +17,10 @@
   z-index: -1;
 }
 
+header:not([data-big]).background:before {
+  background-position: 50% 30%;
+}
+
 header.background:after,
 footer.background:after {
   content: "";

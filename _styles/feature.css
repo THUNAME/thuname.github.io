@@ -4,6 +4,16 @@
   align-items: center;
   gap: 40px;
   margin: 40px 0;
+  padding: 24px;
+  border-radius: var(--rounded);
+  background: var(--background);
+  border: solid 1px var(--light-gray);
+  box-shadow: var(--shadow);
+  transition: box-shadow var(--transition);
+}
+
+.feature:hover {
+  box-shadow: 0 14px 30px 0 var(--overlay);
 }
 
 .feature-image {

@@ -58,6 +58,19 @@
   box-shadow: var(--shadow);
 }
 
+.portrait-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, var(--secondary), var(--background-alt));
+  color: var(--primary);
+  font-family: var(--heading);
+  font-weight: var(--semi-bold);
+  font-size: 2.4rem;
+  letter-spacing: 2px;
+  user-select: none;
+}
+
 .portrait[data-style=tiny] .portrait-image {
   width: 50px;
   margin: 0;
