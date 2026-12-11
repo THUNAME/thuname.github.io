@@ -1,7 +1,7 @@
 ---
 name: Zhaoan Wang
 image: images/wangzhaoan.jpg
-role: masters2023
+role: alumni
 affiliation: Tsinghua University
 aliases:
   - Z. Wang
@@ -12,7 +12,7 @@ links:
   github: lgwza
 ---
 
-I am currently a master's student at the Institute for Network Sciences and Cyberspace, Tsinghua University.
+I am a master's graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University.
 
 ### Conference papers
 

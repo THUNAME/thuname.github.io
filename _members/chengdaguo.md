@@ -1,7 +1,7 @@
 ---
 name: Daguo Cheng
 image: 
-role: PhD2022
+role: postdoc
 affiliation: Tsinghua University
 aliases:
   - D. Cheng
@@ -13,7 +13,7 @@ links:
   github: 
 ---
 
-I am a Ph.D. student at the Institute for Network Sciences and Cyberspace, Tsinghua University, advised by Prof. [Ying Liu](https://www.insc.tsinghua.edu.cn/info/1157/2456.htm) and Assoc. Prof. [Lin He](https://helinhl.github.io/).
+I am a postdoctoral researcher at the Institute for Network Sciences and Cyberspace, Tsinghua University, working with Prof. [Ying Liu](https://www.insc.tsinghua.edu.cn/info/1157/2456.htm) and Assoc. Prof. [Lin He](https://helinhl.github.io/). I received my Ph.D. from the Institute for Network Sciences and Cyberspace, Tsinghua University.
 
 My research focuses on IPv6 network measurement, Internet-wide active address and service discovery, and fully responsive prefix (FRP) probing.
 

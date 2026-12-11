@@ -9,6 +9,12 @@ nav:
 
 目前团队主要研究方向包括：网络空间测绘、互联网体系结构、可编程网络、高性能计算等。研究成果发表在SIGCOMM、USENIX ATC、USENIX Security、NSDI、ToN、TMC、INFOCOM、TPDS、NDSS、Computer Networks、ICNP等国际顶级期刊/会议。
 
+<nav class="research-nav">
+{% for area in site.data.research_areas %}
+  <a href="#{{ area.id }}">{{ area.name }}</a>
+{% endfor %}
+</nav>
+
 {% include section.html %}
 
 {% include search-box.html %}
@@ -21,7 +27,7 @@ nav:
 
 {% include section.html %}
 
-## {{ area.name }}
+<h2 id="{{ area.id }}">{{ area.name }}</h2>
 
 {{ area.description }}
 

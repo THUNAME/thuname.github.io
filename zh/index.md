@@ -19,6 +19,10 @@ lang: zh
 
 # THUNAME 最新动态
 
+[12/2026] 论文 Ferreting Beyond the Seed Distribution: Thorough IPv6 Active Address Discovery 被 INFOCOM'27 录用。
+
+[12/2026] 论文 How IPv6 Extension Headers Behave in the Wild: Filtering, Bypass Surfaces, and Device Fingerprints 被 INFOCOM'27 录用。
+
 [12/2026] 论文 "Asynchrony-Resilient Collective Communication for Distributed Deep Learning" 被 USENIX NSDI'27 录用。
 
 [09/2026] 论文 HybridCache 被 IEEE ICNP'26 录用。
@@ -74,7 +78,9 @@ lang: zh
 
 {% capture text %}
 
-清华大学网络体系结构与测量研究组(THUNAME)目前由刘莹研究员、何林副研究员负责，组内共有博士生7名、硕士生4名。我们致力于研究网络体系结构与测量技术，并以此为基础，开展网络空间测绘、互联网体系结构、网络管理、计算机系统等方面的研究。
+清华大学网络体系结构与测量研究组(THUNAME)目前由刘莹研究员、何林副研究员负责，组内共有博士后1名、博士生6名、硕士生3名。我们致力于研究网络体系结构与测量技术，并以此为基础，开展网络空间测绘、互联网体系结构、网络管理、计算机系统等方面的研究。
+
+THUNAME 全称为 **Tsinghua University Network Architecture and Measurement Group**，即清华大学网络体系结构与测量研究组。
 
 {%
   include button.html
