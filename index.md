@@ -130,7 +130,7 @@ THUNAME stands for **Tsinghua University Network Architecture and Measurement Gr
 
 {%
   include feature.html
-  image="images/publications-collage.jpg"
+  image="images/publications-collage-purple.jpg"
   link="research"
   title="Our Publications"
   text=text
