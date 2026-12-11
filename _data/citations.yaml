@@ -988,7 +988,8 @@
   - Address Spoofing
   plugin: sources.py
   file: sources.yaml
-- title: 'Ferreting Beyond the Seed Distribution: Thorough IPv6 Active Address Discovery'
+- type: paper
+  title: 'Ferreting Beyond the Seed Distribution: Thorough IPv6 Active Address Discovery'
   authors:
   - Zedong Jia
   - Daguo Cheng
@@ -1005,7 +1006,8 @@
   - Active Address Discovery
   plugin: sources.py
   file: sources.yaml
-- title: 'How IPv6 Extension Headers Behave in the Wild: Filtering, Bypass Surfaces,
+- type: paper
+  title: 'How IPv6 Extension Headers Behave in the Wild: Filtering, Bypass Surfaces,
     and Device Fingerprints'
   authors:
   - Zedong Jia
