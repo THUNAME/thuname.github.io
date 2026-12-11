@@ -22,13 +22,22 @@
       {% include icon.html icon=type.icon %}
     {% endif %}
 
-    <img
-      src="{{ member.image | relative_url | uri_escape }}"
-      class="portrait-image"
-      alt="member portrait"
-      loading="lazy"
-      {% include fallback.html %}
-    >
+    {% if member.image and member.image != "" %}
+      <img
+        src="{{ member.image | relative_url | uri_escape }}"
+        class="portrait-image"
+        alt="member portrait"
+        loading="lazy"
+        {% include fallback.html %}
+      >
+    {% else %}
+      <div class="portrait-image portrait-placeholder" aria-hidden="true">
+        <span class="portrait-initials">
+          {%- assign words = member.name | split: " " -%}
+          {%- for word in words -%}{{ word | slice: 0 }}{%- endfor -%}
+        </span>
+      </div>
+    {% endif %}
 
     {% if member.name %}
       <span class="portrait-name">
