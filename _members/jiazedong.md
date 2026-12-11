@@ -13,4 +13,4 @@ links:
   github: ZedongJia
 ---
 
-Hi~! I am currently a 1st-year master's student at the Institute for Network Sciences and Cyberspace, Tsinghua University. See [more](https://zedongjia.github.io).
+Hi~! I am currently a 2nd-year master's student at the Institute for Network Sciences and Cyberspace, Tsinghua University. See [more](https://zedongjia.github.io).

@@ -3,6 +3,20 @@
 
 # THUNAME's Recent News
 
+[12/2026] Asynchrony-Resilient Collective Communication for Distributed Deep Learning accepted to USENIX NSDI'27.
+
+[09/2026] HybridCache accepted to IEEE ICNP'26.
+
+[06/2026] The journal version of Miresga accepted to IEEE Transactions on Computers.
+
+[05/2026] TED: Abusing Tunnel Hosts and IPv6 Extension Headers for Pulsing DoS Attacks accepted to USENIX Security'26.
+
+[05/2026] SpecNet-Agent accepted to the IWQoS'26 Workshop on Networking for Generative AI (NetGenAI-QoS).
+
+[02/2026] Do Not Fall into the Trap (journal version of Luori) accepted to IEEE/ACM Transactions on Networking.
+
+[01/2026] Two papers accepted to IEEE ICC'26, on IPv6 address usage strategies of top Internet services and target generation in sparse IPv6 networks.
+
 [12/2025] Our group won the First Prize in the 3rd IPv6 Technology Application Innovation Competition Final.
 
 [12/2025] AddrProbe accepted to IEEE/ACM Transactions on Networking.
@@ -42,7 +56,7 @@
 
 {% capture text %}
 
-清华大学网络体系结构与测量研究组(THUNAME)目前由刘莹研究员、何林副研究员负责，组内共有博士生6名、硕士生4名。我们致力于研究网络体系结构与测量技术，并以此为基础，开展网络空间测绘、互联网体系结构、网络管理、计算机系统等方面的研究。
+清华大学网络体系结构与测量研究组(THUNAME)目前由刘莹研究员、何林副研究员负责，组内共有博士生7名、硕士生4名。我们致力于研究网络体系结构与测量技术，并以此为基础，开展网络空间测绘、互联网体系结构、网络管理、计算机系统等方面的研究。
 
 
 
@@ -74,7 +88,7 @@
 
 {% capture text %}
 
-目前团队主要研究方向包括：网络空间测绘、互联网体系结构、可编程网络、高性能计算等。研究成果发表在SIGCOMM、USENIX ATC、ToN、TMC、INFOCOM、TPDS、NDSS、Computer Networks、ICNP等国际顶级期刊/会议。
+目前团队主要研究方向包括：网络空间测绘、互联网体系结构、可编程网络、高性能计算等。研究成果发表在SIGCOMM、USENIX ATC、USENIX Security、NSDI、ToN、TMC、INFOCOM、TPDS、NDSS、Computer Networks、ICNP等国际顶级期刊/会议。
 
 
 

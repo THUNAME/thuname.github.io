@@ -1,7 +1,7 @@
 ---
 name: Yilin You
 image: 
-role: masters2022
+role: alumni
 affiliation: Tsinghua University
 aliases:
   - Y. You
@@ -13,3 +13,6 @@ links:
   github: 
 ---
 
+I am a graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, where I was a member of the Network Architecture and Measurement Group (THUNAME).
+
+My research interests include network measurement, Internet architecture, and IPv6 network management.
