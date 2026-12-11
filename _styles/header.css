@@ -6,6 +6,7 @@ header {
   gap: 20px;
   padding: 20px;
   box-shadow: var(--shadow);
+  border-bottom: solid 3px var(--primary);
   position: sticky !important;
   top: 0;
   z-index: 10 !important;
@@ -48,6 +49,7 @@ header a {
 
 .title {
   font-size: var(--large);
+  color: var(--primary);
 }
 
 .subtitle {
@@ -94,6 +96,32 @@ nav {
 
 nav > a {
   padding: 5px;
+}
+
+header nav > a {
+  position: relative;
+}
+
+header nav > a::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  right: 5px;
+  bottom: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--transition);
+}
+
+header nav > a:hover::after {
+  transform: scaleX(1);
+}
+
+[data-dark=true] .logo {
+  filter: brightness(1.5);
 }
 
 nav > a:hover {

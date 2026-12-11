@@ -11,4 +11,9 @@ body {
   line-height: var(--compact);
 }
 
+::selection {
+  background: var(--secondary);
+  color: var(--text);
+}
+
 /*# sourceMappingURL=body.css.map */

@@ -13,8 +13,23 @@
   background-size: cover;
   background-repeat: no-repeat;
   background-position: 50% 50%;
-  opacity: 0.75;
+  opacity: 0.7;
   z-index: -1;
+}
+
+header.background:after,
+footer.background:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(110deg, rgba(255, 255, 255, 0.88) 0%, rgba(247, 238, 251, 0.58) 50%, rgba(255, 255, 255, 0.46) 100%);
+  pointer-events: none;
+}
+
+[data-dark=true] header.background:after,
+[data-dark=true] footer.background:after {
+  background: linear-gradient(110deg, rgba(21, 16, 24, 0.86) 0%, rgba(35, 22, 43, 0.66) 50%, rgba(21, 16, 24, 0.76) 100%);
 }
 
 /*# sourceMappingURL=background.css.map */
