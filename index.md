@@ -1,6 +1,20 @@
 ---
 ---
 
+<!-- Keep this news list in sync with zh/index.md -->
+
+<div style="text-align: right;">
+
+{%
+  include button.html
+  link="zh"
+  text="中文"
+  icon="fa-solid fa-language"
+  style="bare"
+%}
+
+</div>
+
 # THUNAME's Recent News
 
 [12/2026] Asynchrony-Resilient Collective Communication for Distributed Deep Learning accepted to USENIX NSDI'27.
@@ -76,7 +90,7 @@
 {%
   include feature.html
   image="images/members.jpg"
-  link="projects"
+  link="team"
   title="Our Team"
   flip=true
   style="bare"
@@ -106,7 +120,7 @@
 {%
   include feature.html
   image="images/photo.jpg"
-  link="team"
+  link="research"
   title="Our Publications"
   text=text
 %}

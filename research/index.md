@@ -11,16 +11,24 @@ nav:
 
 {% include section.html %}
 
-## Highlighted
-
-{% include citation.html lookup="Gungnir: Autoregressive Model for Unified Generation of IPv6 Fully Responsive Prefixes" style="rich" %}
-
-{% include section.html %}
-
-## All
-
 {% include search-box.html %}
 
 {% include search-info.html %}
 
-{% include list.html data="citations" component="citation" style="rich" %}
+{% assign citation_list = site.data.citations | sort: "date" | reverse %}
+
+{% for area in site.data.research_areas %}
+
+{% include section.html %}
+
+## {{ area.name }}
+
+{{ area.description }}
+
+{% assign works = citation_list | where: "research_area", area.id %}
+
+{% for work in works %}
+{% include citation.html citation=work style="rich" %}
+{% endfor %}
+
+{% endfor %}

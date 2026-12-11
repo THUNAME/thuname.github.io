@@ -7,3 +7,14 @@
 
   tags:
     - resource
+
+- title: FRP-watcher
+  subtitle: Long-term IPv6 FRP monitoring
+  group: IPv6 Measurement
+  image: images/projects/frp-watcher.jpg
+  link: https://thuname.github.io/FRP-watcher/
+  description: FRP-watcher is an open-source tool for long-term monitoring of IPv6 Fully Responsive Prefixes (FRPs). It probes FRPs over ICMPv6, TCP/80, TCP/443, and UDP/53 every day, publishes the collected prefix lists, and provides an interactive explorer of the long-term measurement data.
+
+  tags:
+    - tool
+    - dataset

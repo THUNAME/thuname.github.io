@@ -1,0 +1,19 @@
+- id: ipv6-measurement
+  name: IPv6 Network Measurement
+  description: Internet-wide IPv6 active address discovery, fully responsive prefixes (FRPs), subnet and topology measurement, and IPv6 hitlist construction.
+
+- id: programmable-networks
+  name: Programmable Networks
+  description: High-performance network systems built on programmable switches, including layer-7 load balancing, in-network caching, runtime programmability, and network emulation.
+
+- id: network-security
+  name: Network Security
+  description: IPv6 source address validation, tunnel and extension-header security, covert communication, and measurement-driven security analysis.
+
+- id: cloud-systems
+  name: Cloud and Networked Systems
+  description: Cloud gateways, video delivery, and collective communication systems for distributed deep learning.
+
+- id: ai-networks
+  name: AI for Networks
+  description: Machine learning and large language models for network measurement, service diagnosis, and IoT device identification.

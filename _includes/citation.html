@@ -4,13 +4,15 @@
       "citation.id == include.lookup or citation.title contains include.lookup"
     | first
   %}
+{% elsif include.citation %}
+  {% assign citation = include.citation %}
 {% else %}
   {% assign citation = include %}
 {% endif %}
 
 <div class="citation-container">
   <div class="citation">
-    {% if include.style == "rich" %}
+    {% if include.style == "rich" and citation.image and citation.image != "" %}
       <a
         {% if citation.link %}
           href="{{ citation.link | relative_url | uri_escape }}"

@@ -1,0 +1,97 @@
+# Paper preview images and research-area overrides for citations.
+# Images are resized copies of the original publication previews from
+# the group's publication page (https://helinhl.github.io/publications/).
+# Ids are matched case-insensitively against _data/citations.yaml.
+
+# Journal & magazine papers
+- id: doi:10.1109/TC.2026.3715854
+  image: images/publications/miresga-j.jpg
+- id: doi:10.1016/j.comnet.2025.111921
+  image: images/publications/switchtad.jpg
+- id: doi:10.1109/TON.2025.3645923
+  image: images/publications/addrprobe.jpg
+- id: doi:10.1109/TON.2026.3715537
+  image: images/publications/luori.jpg
+- id: doi:10.1109/TNET.2024.3491314
+  image: images/publications/pmap.jpg
+- id: doi:10.1109/TNET.2024.3406508
+  image: images/publications/addrminer-j.jpg
+- id: doi:10.1109/tmc.2024.3410645
+  image: images/publications/wisecam-j.jpg
+- id: doi:10.1109/TMC.2022.3183118
+  image: images/publications/autoiot.jpg
+- id: doi:10.1109/MNET.123.2200111
+  image: images/publications/sav6.jpg
+- id: doi:10.1109/TPDS.2021.3136575
+  image: images/publications/cofilter.jpg
+- id: doi:10.1109/TNET.2022.3145040
+  image: images/publications/det-j.jpg
+- id: doi:10.1109/TNET.2022.3142126
+  image: images/publications/turbonet.jpg
+- id: doi:10.1109/TNET.2020.3047667
+  image: images/publications/pavi.jpg
+- id: doi:10.1109/IWQOS52092.2021.9521336
+  image: images/publications/psav.jpg
+- id: doi:10.1016/j.comnet.2021.108323
+  image: images/publications/p4dad-c.jpg
+  area: network-security
+- id: doi:10.1109/ICC40277.2020.9149310
+  image: images/publications/p4dad-c.jpg
+  area: network-security
+- id: doi:10.1109/IWQoS49365.2020.9212980
+  image: images/publications/det.jpg
+- id: doi:10.1109/INFOCOM.2019.8737453
+  image: images/publications/pavi.jpg
+- id: doi:10.1007/s11432-017-9298-3
+  image: images/publications/gagms.jpg
+- id: doi:10.1109/ACCESS.2018.2879489
+  image: images/publications/accsur.jpg
+- id: doi:10.26599/TST.2018.9010025
+  image: images/publications/risp.jpg
+- id: doi:10.1109/PCCC.2017.8280451
+  image: images/publications/isap.jpg
+- id: doi:10.1007/s11432-015-5461-0
+  image: images/publications/nidtga.jpg
+
+# Conference papers
+- id: doi:10.1109/icnp65844.2025.11192454
+  image: images/publications/helixir.jpg
+  area: ipv6-measurement
+- id: doi:10.1109/icnp65844.2025.11192387
+  image: images/publications/subrecon.jpg
+- id: doi:10.1109/infocom55648.2025.11044705
+  image: images/publications/6map.jpg
+  area: ipv6-measurement
+- id: doi:10.1145/3696410.3714809
+  image: images/publications/miresga-c.jpg
+- id: doi:10.1145/3651890.3672230
+  image: images/publications/p4runpro.jpg
+- id: doi:10.1145/3730567.3768591
+  image: images/publications/topohunter.jpg
+- id: doi:10.1145/3718958.3754346
+  image: images/publications/lightstream.jpg
+- id: doi:10.1145/3696410.3714669
+  image: images/publications/ipdb.jpg
+- id: doi:10.1109/icc59461.2026.11587645
+  image: images/publications/addrstrategy.jpg
+- id: doi:10.1109/infocom59046.2026.11571703
+  image: images/publications/spade.jpg
+- id: doi:10.1109/ICNP65844.2025.11192425
+  image: images/publications/gungnir.jpg
+- id: doi:10.1109/IWQoS65803.2025.11143432
+  image: images/publications/tunnelsav.jpg
+- id: doi:10.1109/IWQoS65803.2025.11143455
+  image: images/publications/apcc.jpg
+- id: url:https://www.usenix.org/conference/atc25/presentation/yang-yifan
+  image: images/publications/tgw.jpg
+  area: cloud-systems
+- id: doi:10.1109/ICNP61940.2024.10858548
+  image: images/publications/luori.jpg
+- id: doi:10.1109/IPCCC59868.2024.10850165
+  image: images/publications/6to4.jpg
+
+# Area overrides for entries without a preview image
+- id: isbn:978-1-939133-48-9
+  area: cloud-systems
+- id: doi:10.1186/s42400-025-00420-2
+  area: ai-networks
