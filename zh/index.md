@@ -33,6 +33,9 @@ lang: zh
 
 [01/2026] 两篇论文被 IEEE ICC'26 录用，分别研究顶级互联网服务的 IPv6 地址使用策略与稀疏 IPv6 网络中的目标生成。
 
+<details markdown="1">
+<summary>展开更早的新闻</summary>
+
 [12/2025] 课题组荣获第三届 IPv6 技术应用创新大赛总决赛一等奖。
 
 [12/2025] 论文 AddrProbe 被 IEEE/ACM Transactions on Networking 录用。
@@ -62,6 +65,8 @@ lang: zh
 [07/2024] 论文 Luori 被 ICNP'24 录用。
 
 [05/2024] 论文 P4runpro 被 SIGCOMM'24 录用。
+
+</details>
 
 {% include section.html %}
 
@@ -109,7 +114,7 @@ lang: zh
 
 {%
   include feature.html
-  image="images/photo.jpg"
+  image="images/publications-collage.jpg"
   link="research"
   title="论文发表"
   text=text

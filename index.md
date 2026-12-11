@@ -31,6 +31,9 @@
 
 [01/2026] Two papers accepted to IEEE ICC'26, on IPv6 address usage strategies of top Internet services and target generation in sparse IPv6 networks.
 
+<details markdown="1">
+<summary>Show earlier news</summary>
+
 [12/2025] Our group won the First Prize in the 3rd IPv6 Technology Application Innovation Competition Final.
 
 [12/2025] AddrProbe accepted to IEEE/ACM Transactions on Networking.
@@ -60,6 +63,8 @@
 [07/2024] Luori accepted to ICNP’24.
 
 [05/2024] P4runpro accepted to SIGCOMM’24
+
+</details>
 
 {% include section.html %}
 
@@ -119,7 +124,7 @@
 
 {%
   include feature.html
-  image="images/photo.jpg"
+  image="images/publications-collage.jpg"
   link="research"
   title="Our Publications"
   text=text
