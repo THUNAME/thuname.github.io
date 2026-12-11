@@ -3,26 +3,29 @@
 
 // colors
 [data-dark="false"] {
-  --primary: #0795d9;
-  --secondary: #7dd3fc;
-  --text: #000000;
+  // Tsinghua purple palette
+  --primary: #660874;
+  --primary-dark: #45034f;
+  --secondary: #e9d9f3;
+  --text: #211a25;
   --background: #ffffff;
-  --background-alt: #fafafa;
-  --light-gray: #e0e0e0;
-  --gray: #808080;
-  --dark-gray: #404040;
-  --overlay: #00000020;
+  --background-alt: #faf6fc;
+  --light-gray: #e8e0ee;
+  --gray: #7d7385;
+  --dark-gray: #4b4352;
+  --overlay: #66087414;
 }
 [data-dark="true"] {
-  --primary: #0795d9;
-  --secondary: #075985;
-  --text: #ffffff;
-  --background: #181818;
-  --background-alt: #1c1c1c;
-  --light-gray: #404040;
-  --gray: #808080;
-  --dark-gray: #b0b0b0;
-  --overlay: #ffffff10;
+  --primary: #cda2e0;
+  --primary-dark: #ddc2ea;
+  --secondary: #3d2149;
+  --text: #f5f0f8;
+  --background: #151018;
+  --background-alt: #1c1521;
+  --light-gray: #3a3040;
+  --gray: #9c92a4;
+  --dark-gray: #d8d0de;
+  --overlay: #ffffff12;
 }
 
 :root {
@@ -48,7 +51,7 @@
   --compact: 1.5;
 
   // effects
-  --rounded: 3px;
-  --shadow: 0 0 10px 0 var(--overlay);
+  --rounded: 8px;
+  --shadow: 0 4px 16px 0 var(--overlay);
   --transition: 0.2s ease;
 }

@@ -13,3 +13,8 @@ body {
   text-align: center;
   line-height: var(--compact);
 }
+
+::selection {
+  background: var(--secondary);
+  color: var(--text);
+}

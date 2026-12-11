@@ -16,16 +16,17 @@ summary {
   margin: 0 -20px;
   padding: 10px;
   line-height: var(--compact);
+  font-weight: var(--semi-bold);
   transition: background var(--transition);
   cursor: pointer;
 }
 
 summary:hover {
-  background: var(--light-gray);
+  background: var(--secondary);
 }
 
 details[open] summary {
-  background: var(--light-gray);
+  background: var(--secondary);
 }
 
 summary::before {
@@ -36,6 +37,7 @@ summary::before {
   margin-right: 5px;
   width: 1em;
   height: 1em;
+  color: var(--primary);
 }
 
 details[open] summary::before {

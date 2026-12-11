@@ -26,7 +26,8 @@ html {
 }
 
 .research-nav a:hover {
-  background: var(--light-gray);
+  background: var(--primary);
+  color: var(--background);
 }
 
 h2[id] {
