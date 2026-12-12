@@ -8,7 +8,6 @@ aliases:
   - Yifan Yang
 links:
   email: yangyifan0202@gmail.com
-  home-page: https://thuname.github.io/lab-website/members/yangyifan.html
   orcid: 0009-0002-6868-1220
   github: yyf1023
 ---
@@ -19,6 +18,22 @@ interests are programmable data plane and distributed collective
 communication.
 
 ### Publications
+
+**HybridCache: A General-Purpose Hybrid Key-Value Caching Architecture in Programmable Switches**\
+Jiasheng Zhou, Xiaoyi Shi, **Yifan Yang**, Ying Liu, Lin He, Rongbang Wu, Jinlong E\
+_ICNP 2026_
+
+**Lightning in the Dark: Uncovering Global IPv6 Router Interfaces and Their Security Implications**\
+Jiasheng Zhou, Ying Liu, Lin He, Xiaoyi Shi, **Yifan Yang**, Chentian Wei, Daguo Cheng, Wenwen Gong, Jiahai Yang\
+_ICNP 2025_
+
+**SubRecon: Efficient Internet-wide IPv6 Subnet Discovery and Its Applications**\
+Jiasheng Zhou, Ying Liu, Lin He, **Yifan Yang**, Xiaoyi Shi, Daguo Cheng, Chentian Wei, Yun Fan, Guanglei Song\
+_ICNP 2025_
+
+**SwitchTAD: Defending Deep Learning-Based Website Fingerprinting Attacks with Programmable Switches**\
+Jiasheng Zhou, Lin He, Xiaoyi Shi, **Yifan Yang**, Jinlong E, Ying Liu\
+_Computer Networks, 2026_
 
 [Asynchrony-Resilient Collective Communication for Distributed Deep Learning]()\
 **Yifan Yang**, Jiamin Cao, Jiaqi Gao, Shangfeng Shi, Xiaoyi Shi, Jiasheng Zhou, Lin He, Ying Liu, Dennis Cai, Ennan Zhai\

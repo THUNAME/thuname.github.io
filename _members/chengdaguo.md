@@ -24,6 +24,38 @@ _INFOCOM 2027_
 Zedong Jia, Lin He, Le Gai, **Daguo Cheng**, Chentian Wei, Kun Guo, Chenyi Liu, Shenglin Zhang, Ying Liu\
 _INFOCOM 2027_
 
+**TED: Abusing Tunnel Hosts and IPv6 Extension Headers for Pulsing DoS Attacks**\
+Le Gai, Zedong Jia, Lin He, **Daguo Cheng**, Chentian Wei, Ying Liu\
+_USENIX Security 2026_
+
+**Understanding the IPv6 Address Usage Strategies of Top Internet Services**\
+Lin He, Zedong Jia, **Daguo Cheng**, Jinlong E, Yuhan Du, Guanglei Song, Ying Liu, Xingang Shi, Shenglin Zhang, Jiahai Yang, Mingwei Xu\
+_ICC 2026_
+
+**SpecNet-Agent: Network-Aware Speculation Control for QoS in Agentic Generative AI Services**\
+Le Gai, Lin He, Chentian Wei, Zedong Jia, **Daguo Cheng**, Ying Liu\
+_IWQoS NetGenAI 2026_
+
+**Gungnir: Autoregressive Model for Unified Generation of IPv6 Fully Responsive Prefixes**\
+Chentian Wei, Ying Liu, Lin He, **Daguo Cheng**, Jiasheng Zhou\
+_ICNP 2025_
+
+**Bringing New Life to Old Tools: Measuring Source Address Validation Deployment with 6in4 Tunnels**\
+Jiaxing Guo, Lin He, **Daguo Cheng**, Xingang Shi, Ying Liu\
+_IWQoS 2025_
+
+**APCC: Enabling Reliable IPv6 Covert Communication with Aliased Prefixes**\
+Zhaoan Wang, Lin He, **Daguo Cheng**, Ying Liu\
+_IWQoS 2025_
+
+**TopoMiner: Efficient IPv6 Topology Discovery**\
+Li Tan, Hongwei Li, Lin He, Wenwen Gong, Guanglei Song, **Daguo Cheng**, Jiahai Yang, Ying Liu\
+_ICC 2025_
+
+**Poster: TopoHunter: Enabling Efficient and High-Coverage Active IPv6 Topology Discovery**\
+Wenwen Gong, Lin He, Hongwei Li, Guanglei Song, Wentong Wang, **Daguo Cheng**, Enhuan Dong, Chenglong Li, Hui Zhang, Zhiliang Wang, Jinlong E, Ying Liu, Jiahai Yang\
+_IMC 2025 (Poster)_
+
 [Divide, Predict, Conquer: Adaptive Internet-wide Service Discovery with Limited Seeds](https://doi.org/10.1109/INFOCOM59046.2026.11571703)\
 **Daguo Cheng**, Zedong Jia, Ying Liu, Lin He, Le Gai, Chao He, Jiuzhou Zhang, Chentian Wei, Jiasheng Zhou, Zhaoan Wang, Jinlong E\
 _INFOCOM 2026_

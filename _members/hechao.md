@@ -8,8 +8,8 @@ aliases:
   - Chao He
 links:
   email: i5user@hust.edu.cn
-  orcid: https://orcid.org/0009-0000-8049-4693
-  github: https://github.com/i5user
+  orcid: 0009-0000-8049-4693
+  github: i5user
 ---
 
 ### New Ph.D. Node Joined the Network 🌱
@@ -23,3 +23,10 @@ My research interests include **network measurement**, **programmable networks**
 During my Ph.D. journey, I hope to stay curious, enjoy research, learn from the community, and make steady progress toward a smooth graduation.
 
 If you would like to discuss research or share interesting ideas, please feel free to contact me.
+
+### Publications
+
+**Divide, Predict, Conquer: Adaptive Internet-wide Service Discovery with Limited Seeds**\
+Daguo Cheng, Zedong Jia, Ying Liu, Lin He, **Chao He**, Jiuzhou Zhang, Chentian Wei, Jiasheng Zhou, Zhaoan Wang, Jinlong E\
+_INFOCOM 2026_
+

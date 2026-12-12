@@ -20,7 +20,7 @@
 
 {% assign title_letters = "T,H,U,N,A,M,E" | split: "," %}
 {% assign animate_title = false %}
-{% if is_home and site.title == "THUNAME" and title_letters.size == 7 %}
+{% if site.title == "THUNAME" and title_letters.size == 7 %}
   {% assign animate_title = true %}
 {% endif %}
 

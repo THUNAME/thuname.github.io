@@ -17,6 +17,22 @@ I am currently a 3rd-year master's student at the Institute for Network Sciences
 
 ##### Conferences
 
+**Asynchrony-Resilient Collective Communication for Distributed Deep Learning**\
+Yifan Yang, Jiamin Cao, Jiaqi Gao, Shangfeng Shi, Xiaoyi Shi, **Jiasheng Zhou**, Lin He, Ying Liu, Dennis Cai, Ennan Zhai\
+_NSDI 2027_
+
+**Divide, Predict, Conquer: Adaptive Internet-wide Service Discovery with Limited Seeds**\
+Daguo Cheng, Zedong Jia, Ying Liu, Lin He, Chao He, Jiuzhou Zhang, Chentian Wei, **Jiasheng Zhou**, Zhaoan Wang, Jinlong E\
+_INFOCOM 2026_
+
+**TGW: Operating an Efficient and Resilient Cloud Gateway at Scale**\
+Yifan Yang, Lin He, **Jiasheng Zhou**, Xiaoyi Shi, Yichi Xu, Shicheng Wang, Jinlong E, Ying Liu, Junwei Zhang, Zhuang Yuan, Hengyang Xu\
+_USENIX ATC 2025_
+
+**Gungnir: Autoregressive Model for Unified Generation of IPv6 Fully Responsive Prefixes**\
+Chentian Wei, Ying Liu, Lin He, Daguo Cheng, **Jiasheng Zhou**\
+_ICNP 2025_
+
 **HybridCache: A General-Purpose Hybrid Key-Value Caching Architecture in Programmable Switches**\
 **Jiasheng Zhou**, Xiaoyi Shi, Yifan Yang, Ying Liu, Lin He, Rongbang Wu, Jinlong E\
 _ICNP 2026_
@@ -42,6 +58,10 @@ Yifan Yang, Lin He, **Jiasheng Zhou**, Xiaoyi Shi, Jiamin Cao, Ying Liu\
 _SIGCOMM 2024_
 
 ##### Journals
+
+**Miresga: Achieving High-Performance and Reliable Layer-7 Load Balancing with Programmable Switches**\
+Xiaoyi Shi, Ying Liu, Lin He, Yifan Yang, **Jiasheng Zhou**, Rongbang Wu, Jinlong E\
+_IEEE Transactions on Computers, 2026_
 
 [SwitchTAD: Defending Deep Learning-Based Website Fingerprinting Attacks with Programmable Switches](https://doi.org/10.1016/j.comnet.2025.111921)\
 **Jiasheng Zhou**, Lin He, Xiaoyi Shi, Yifan Yang, Jinlong E, Ying Liu\

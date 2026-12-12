@@ -28,3 +28,10 @@ Published in: 2025 IEEE/ACM 33rd International Symposium on Quality of Service (
 Daguo Cheng, Lin He#, Chentian Wei, Qilei Yin, Boran Jin, __Zhaoan Wang__, Xiaoteng Pan, Sixu Zhou, Ying Liu, Shenglin Zhang, Fuchao Tan, and Wenmao Liu.
 In Proceedings of the 32nd IEEE International Conference on Network Protocols (ICNP)
 Charleroi, Belgium, October 28-31, 2024
+
+### Journal papers
+
+**Do Not Fall into the Trap: Efficiently Discovering IPv6 Fully Responsive Prefixes in the Wild**\
+Lin He, Chentian Wei, Daguo Cheng, Qilei Yin, Boran Jin, **Zhaoan Wang**, Xiaoteng Pan, Sixu Zhou, Ying Liu, Shenglin Zhang, Fuchao Tan, Wenmao Liu\
+_IEEE/ACM Transactions on Networking, 2026_
+
