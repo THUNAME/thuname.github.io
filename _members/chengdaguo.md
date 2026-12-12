@@ -8,9 +8,6 @@ aliases:
   - Daguo Cheng
 links:
   email: cdg22@mails.tsinghua.edu.cn
-  home-page: 
-  orcid: 
-  github: 
 ---
 
 I am a postdoctoral researcher at the Institute for Network Sciences and Cyberspace, Tsinghua University, working with Prof. [Ying Liu](https://www.insc.tsinghua.edu.cn/info/1157/2456.htm) and Assoc. Prof. [Lin He](https://helinhl.github.io/). I received my Ph.D. from the Institute for Network Sciences and Cyberspace, Tsinghua University.
@@ -18,6 +15,14 @@ I am a postdoctoral researcher at the Institute for Network Sciences and Cybersp
 My research focuses on IPv6 network measurement, Internet-wide active address and service discovery, and fully responsive prefix (FRP) probing.
 
 ### Publications
+
+**Ferreting Beyond the Seed Distribution: Thorough IPv6 Active Address Discovery**\
+Zedong Jia, **Daguo Cheng**, Le Gai, Chentian Wei, Jinlong E, Ying Liu, Lin He\
+_INFOCOM 2027_
+
+**How IPv6 Extension Headers Behave in the Wild: Filtering, Bypass Surfaces, and Device Fingerprints**\
+Zedong Jia, Lin He, Le Gai, **Daguo Cheng**, Chentian Wei, Kun Guo, Chenyi Liu, Shenglin Zhang, Ying Liu\
+_INFOCOM 2027_
 
 [Divide, Predict, Conquer: Adaptive Internet-wide Service Discovery with Limited Seeds](https://doi.org/10.1109/INFOCOM59046.2026.11571703)\
 **Daguo Cheng**, Zedong Jia, Ying Liu, Lin He, Le Gai, Chao He, Jiuzhou Zhang, Chentian Wei, Jiasheng Zhou, Zhaoan Wang, Jinlong E\
