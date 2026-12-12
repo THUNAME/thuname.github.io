@@ -12,6 +12,11 @@ postdoc:
   description: Postdoctoral Researcher
   description_zh: 博士后
 
+engineer:
+  icon: fa-solid fa-screwdriver-wrench
+  description: Engineer
+  description_zh: 工程师
+
 phd:
   icon: fa-solid fa-graduation-cap
   description: PhD Student
@@ -21,6 +26,11 @@ undergrad:
   icon: fa-solid fa-user-graduate
   description: Undergraduate Student
   description_zh: 本科生
+
+visiting:
+  icon: fa-solid fa-user-clock
+  description: Visiting Student
+  description_zh: 访问学生
 
 alumni:
   icon: fa-solid fa-user-graduate

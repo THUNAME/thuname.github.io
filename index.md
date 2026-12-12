@@ -68,7 +68,7 @@ lang: en
 
 {% capture text %}
 
-THUNAME is led by Prof. Ying Liu and Assoc. Prof. Lin He. The group currently consists of 1 postdoctoral researcher, 6 Ph.D. students, and 3 master's students. Our research focuses on network architecture and measurement, including cyberspace mapping, Internet architecture, network management, and computer systems.
+THUNAME is led by Prof. Ying Liu and Assoc. Prof. Lin He. The group currently consists of 1 postdoctoral researcher, 1 engineer, 6 Ph.D. students, 3 master's students, and 1 visiting student. Our research focuses on network architecture and measurement, including cyberspace mapping, Internet architecture, network management, and computer systems.
 
 THUNAME stands for **Tsinghua University Network Architecture and Measurement Group**, based at the Institute for Network Sciences and Cyberspace, Tsinghua University.
 

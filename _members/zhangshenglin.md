@@ -13,4 +13,4 @@ links:
   github: 
 ---
 
-I am a faculty member at Nankai University and a former member of the Network Architecture and Measurement Group (THUNAME) at Tsinghua University.
+I received my Ph.D. from the Institute for Network Sciences and Cyberspace, Tsinghua University, and am now a faculty member at Nankai University. I was a member of the Network Architecture and Measurement Group (THUNAME).
