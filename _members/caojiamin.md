@@ -16,6 +16,10 @@ I am a graduate of the Institute for Network Sciences and Cyberspace, Tsinghua U
 Yifan Yang, **Jiamin Cao**, Jiaqi Gao, Shangfeng Shi, Xiaoyi Shi, Jiasheng Zhou, Lin He, Ying Liu, Dennis Cai, Ennan Zhai\
 _NSDI 2027_
 
+**SyCCL: Exploiting Symmetry for Efficient Collective Communication Scheduling**\
+**Jiamin Cao**, Shangfeng Shi, Jiaqi Gao, Weisen Liu, Yifan Yang, Yichi Xu, Zhilong Zheng, Yu Guan, Kun Qian, Ying Liu, Mingwei Xu, Tianshu Wang, Ning Wang, Jianbo Dong, Binzhang Fu, Dennis Cai, Ennan Zhai\
+_SIGCOMM 2025_
+
 **P4runpro: Enabling Runtime Programmability for RMT Programmable Switches**\
 Yifan Yang, Lin He, Jiasheng Zhou, Xiaoyi Shi, **Jiamin Cao**, Ying Liu\
 _SIGCOMM 2024_
