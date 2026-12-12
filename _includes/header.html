@@ -6,6 +6,24 @@
   {% assign home = "/zh/" %}
 {% endif %}
 
+{% assign is_home = false %}
+{% if page.url == "/" or page.url == "/zh/" %}
+  {% assign is_home = true %}
+{% endif %}
+
+{% assign full_name = "Tsinghua University Network Architecture and Measurement Group" %}
+{% assign title_words = "Tsinghua,University,Network,Architecture,and,Measurement,Group" | split: "," %}
+{% if lang == "zh" %}
+  {% assign full_name = "清华大学网络体系结构与测量研究组" %}
+  {% assign title_words = "清华,大学,网络,体系结构,与,测量,研究组" | split: "," %}
+{% endif %}
+
+{% assign title_letters = "T,H,U,N,A,M,E" | split: "," %}
+{% assign animate_title = false %}
+{% if is_home and site.title == "THUNAME" and title_letters.size == 7 %}
+  {% assign animate_title = true %}
+{% endif %}
+
 {% assign svg = "images/logo.svg" | file_exists %}
 {% assign png = "images/logo.png" | file_exists %}
 {% assign jpg = "images/logo.jpg" | file_exists %}
@@ -17,11 +35,17 @@
   {% if dark == true or dark == false %}
     data-dark="{{ dark }}"
   {% endif %}
-  {% if page.url == "/" or page.url == "/zh/" %}
+  {% if is_home %}
     data-big
   {% endif %}
 >
-  <a href="{{ home | relative_url }}" class="home">
+  <a
+    href="{{ home | relative_url }}"
+    class="home"
+    {% if animate_title %}
+      aria-label="{{ site.title | xml_escape }} — {{ full_name | xml_escape }}"
+    {% endif %}
+  >
     {% if logo %}
       <span class="logo">
         {% if svg %}
@@ -34,7 +58,19 @@
     {% if site.logo-text != false %}
       <span class="title-text" data-tooltip="{% if lang == 'zh' %}首页{% else %}Home{% endif %}">
         {% if site.title and site.show-title != false %}
-          <span class="title">{{ site.title }}</span>
+          {% if animate_title %}
+            <span class="title title-animated" aria-hidden="true" data-full="{{ full_name | xml_escape }}">
+              {% for letter in title_letters %}
+                {% assign word = title_words[forloop.index0] %}
+                <span class="title-token">
+                  <span class="token-letter">{{ letter }}</span>
+                  <span class="token-word">{{ word }}{% if lang == "en" %}{% unless forloop.last %}&nbsp;{% endunless %}{% endif %}</span>
+                </span>
+              {% endfor %}
+            </span>
+          {% else %}
+            <span class="title">{{ site.title }}</span>
+          {% endif %}
         {% endif %}
         {% if site.subtitle and site.show-subtitle != false %}
           <span class="subtitle">{{ site.subtitle }}</span>
