@@ -35,7 +35,7 @@ _ICNP 2025_
 Jiasheng Zhou, Lin He, Xiaoyi Shi, **Yifan Yang**, Jinlong E, Ying Liu\
 _Computer Networks, 2026_
 
-[Asynchrony-Resilient Collective Communication for Distributed Deep Learning]()\
+**Asynchrony-Resilient Collective Communication for Distributed Deep Learning**\
 **Yifan Yang**, Jiamin Cao, Jiaqi Gao, Shangfeng Shi, Xiaoyi Shi, Jiasheng Zhou, Lin He, Ying Liu, Dennis Cai, Ennan Zhai\
 _USENIX NSDI 2027 (to appear)_
 
