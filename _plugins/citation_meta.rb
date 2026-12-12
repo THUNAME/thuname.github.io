@@ -42,6 +42,25 @@ module ThunameCitations
     "ipv6-measurement"
   end
 
+  def self.group_member_names(site)
+    members = site.collections["members"]&.docs || []
+    members
+      .flat_map { |member| [member.data["name"], *Array(member.data["aliases"])] }
+      .map { |name| name.to_s.strip.downcase }
+      .reject(&:empty?)
+      .uniq
+  end
+
+  # Papers with no THUNAME author, or with Lin He as the only THUNAME author,
+  # are collaborations with students from other groups and are not shown on
+  # the research page.
+  def self.hide_from_research?(citation, group_names)
+    authors = Array(citation["authors"]).map { |author| author.to_s.strip.downcase }
+    group_authors = authors.select { |author| group_names.include?(author) }.uniq
+    group_authors.empty? ||
+      (group_authors.length == 1 && group_authors.first == "lin he")
+  end
+
   def self.apply(site)
     citations = site.data["citations"]
     return unless citations.is_a?(Array)
@@ -56,6 +75,8 @@ module ThunameCitations
     end
     citations.replace(deduped.values)
 
+    group_names = group_member_names(site)
+
     meta = {}
     Array(site.data["citation_images"]).each do |entry|
       id = entry["id"].to_s.downcase
@@ -69,6 +90,7 @@ module ThunameCitations
       citation["research_area"] = overrides["area"].to_s if overrides["area"]
       citation["research_area"] ||= area_for(citation)
       citation["image"] ||= overrides["image"].to_s unless overrides["image"].to_s.empty?
+      citation["research_hidden"] = hide_from_research?(citation, group_names)
     end
   end
 end

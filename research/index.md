@@ -21,7 +21,7 @@ nav:
 
 {% include search-info.html %}
 
-{% assign citation_list = site.data.citations | sort: "date" | reverse %}
+{% assign citation_list = site.data.citations | where_exp: "citation", "citation.research_hidden != true" | sort: "date" | reverse %}
 
 {% for area in site.data.research_areas %}
 
