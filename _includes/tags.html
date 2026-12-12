@@ -24,7 +24,7 @@
       <a
         href="{{ link }}?search=&quot;tag: {{ tag }}&quot;"
         class="tag"
-        data-tooltip="Show items with the tag &quot;{{ tag }}&quot;"
+        data-tooltip="{% if page.lang == 'zh' %}显示标签为 “{{ tag }}” 的条目{% else %}Show items with the tag &quot;{{ tag }}&quot;{% endif %}"
       >
         {{ tag }}
       </a>

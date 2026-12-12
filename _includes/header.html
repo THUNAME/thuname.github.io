@@ -1,5 +1,10 @@
 {% assign image = page.header | default: site.header %}
 {% assign dark = page.header-dark | is_nil: site.header-dark %}
+{% assign lang = page.lang | default: "en" %}
+{% assign home = "/" %}
+{% if lang == "zh" %}
+  {% assign home = "/zh/" %}
+{% endif %}
 
 {% assign svg = "images/logo.svg" | file_exists %}
 {% assign png = "images/logo.png" | file_exists %}
@@ -12,11 +17,11 @@
   {% if dark == true or dark == false %}
     data-dark="{{ dark }}"
   {% endif %}
-  {% if page.url == "/" %}
+  {% if page.url == "/" or page.url == "/zh/" %}
     data-big
   {% endif %}
 >
-  <a href="{{ "/" | relative_url }}" class="home">
+  <a href="{{ home | relative_url }}" class="home">
     {% if logo %}
       <span class="logo">
         {% if svg %}
@@ -27,7 +32,7 @@
       </span>
     {% endif %}
     {% if site.logo-text != false %}
-      <span class="title-text" data-tooltip="Home">
+      <span class="title-text" data-tooltip="{% if lang == 'zh' %}首页{% else %}Home{% endif %}">
         {% if site.title and site.show-title != false %}
           <span class="title">{{ site.title }}</span>
         {% endif %}
@@ -38,22 +43,43 @@
     {% endif %}
   </a>
 
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+  <input class="nav-toggle" type="checkbox" aria-label="{% if lang == 'zh' %}显示/隐藏导航{% else %}show/hide nav{% endif %}">
 
   <nav>
     {% assign pages = site.pages
-      | where_exp: "page", "page.nav"
+      | where_exp: "p", "p.nav"
       | sort: "nav.order"
     %}
-    {% for page in pages %}
-      {% if page.nav %}
+    {% for p in pages %}
+      {% if p.lang == lang %}
         <a
-          href="{{ page.dir | relative_url | uri_escape }}"
-          data-tooltip="{{ page.nav.tooltip | xml_escape }}"
+          href="{{ p.dir | relative_url | uri_escape }}"
+          data-tooltip="{{ p.nav.tooltip | xml_escape }}"
         >
-          {{ page.title }}
+          {{ p.title }}
         </a>
       {% endif %}
     {% endfor %}
   </nav>
+
+  {% if lang == "zh" %}
+    {% assign lang_url = page.url | remove_first: "/zh" %}
+    {% assign lang_text = "English" %}
+    {% assign lang_tooltip = "View this page in English" %}
+  {% else %}
+    {% assign lang_url = "/zh" | append: page.url %}
+    {% assign lang_text = "中文" %}
+    {% assign lang_tooltip = "查看中文版" %}
+  {% endif %}
+  {% assign translated = site.pages | where: "url", lang_url | first %}
+  {% if translated %}
+    <a
+      class="lang-switch"
+      href="{{ lang_url | relative_url | uri_escape }}"
+      data-tooltip="{{ lang_tooltip }}"
+    >
+      {% include icon.html icon="fa-solid fa-language" %}
+      <span>{{ lang_text }}</span>
+    </a>
+  {% endif %}
 </header>

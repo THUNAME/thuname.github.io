@@ -24,6 +24,7 @@ defaults:
       path: ""
     values:
       layout: default
+      lang: en
   # markdown files in /_members
   - scope:
       type: "members"

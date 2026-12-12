@@ -69,6 +69,32 @@ header a {
   font-weight: var(--thin);
 }
 
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  padding: 4px 12px;
+  border: solid 1px var(--light-gray);
+  border-radius: 999px;
+  font-family: var(--heading);
+  font-size: 0.9rem;
+  line-height: 1.2;
+  color: var(--text);
+  text-decoration: none;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.lang-switch:hover {
+  background: var(--secondary);
+  color: var(--primary);
+  border-color: var(--secondary);
+}
+
+.lang-switch .icon {
+  color: var(--primary);
+}
+
 .nav-toggle {
   display: none;
   position: relative;

@@ -1,19 +1,8 @@
 ---
+lang: en
 ---
 
 <!-- Keep this news list in sync with zh/index.md -->
-
-<div style="text-align: right;">
-
-{%
-  include button.html
-  link="zh"
-  text="中文"
-  icon="fa-solid fa-language"
-  style="bare"
-%}
-
-</div>
 
 # THUNAME's Recent News
 
@@ -79,7 +68,7 @@
 
 {% capture text %}
 
-清华大学网络体系结构与测量研究组(THUNAME)目前由刘莹研究员、何林副研究员负责，组内共有博士后1名、博士生6名、硕士生3名。我们致力于研究网络体系结构与测量技术，并以此为基础，开展网络空间测绘、互联网体系结构、网络管理、计算机系统等方面的研究。
+THUNAME is led by Prof. Ying Liu and Assoc. Prof. Lin He. The group currently consists of 1 postdoctoral researcher, 6 Ph.D. students, and 3 master's students. Our research focuses on network architecture and measurement, including cyberspace mapping, Internet architecture, network management, and computer systems.
 
 THUNAME stands for **Tsinghua University Network Architecture and Measurement Group**, based at the Institute for Network Sciences and Cyberspace, Tsinghua University.
 
@@ -113,7 +102,7 @@ THUNAME stands for **Tsinghua University Network Architecture and Measurement Gr
 
 {% capture text %}
 
-目前团队主要研究方向包括：网络空间测绘、互联网体系结构、可编程网络、高性能计算等。研究成果发表在SIGCOMM、USENIX ATC、USENIX Security、NSDI、ToN、TMC、INFOCOM、TPDS、NDSS、Computer Networks、ICNP等国际顶级期刊/会议。
+Our research focuses on cyberspace mapping, Internet architecture, programmable networks, and high-performance computing. Our work has been published in SIGCOMM, USENIX ATC, USENIX Security, NSDI, ToN, TMC, INFOCOM, TPDS, NDSS, Computer Networks, ICNP, and other top journals and conferences.
 
 
 

@@ -1,5 +1,6 @@
 ---
 title: Team
+lang: en
 nav:
   order: 4
   tooltip: About our team
@@ -8,7 +9,7 @@ nav:
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
 
-清华大学网络体系结构与测量研究组(THUNAME)目前由刘莹研究员、何林副研究员负责，组内共有博士后1名、博士生6名、硕士生3名。我们致力于研究网络体系结构与测量技术，并以此为基础，开展网络空间测绘、互联网体系结构、网络管理、计算机系统等方面的研究。
+THUNAME is led by Prof. Ying Liu and Assoc. Prof. Lin He. The group currently consists of 1 postdoctoral researcher, 6 Ph.D. students, and 3 master's students. Our research focuses on network architecture and measurement, including cyberspace mapping, Internet architecture, network management, and computer systems.
 
 
 {% include section.html %}

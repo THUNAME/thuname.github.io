@@ -26,17 +26,18 @@
   <div>
     &copy; {{ site.time | date: "%Y" }}
     {{ site.title }}
-    &nbsp; | &nbsp; Built with
+    &nbsp; | &nbsp; {% if page.lang == "zh" %}基于{% else %}Built with{% endif %}
     <a href="https://github.com/greenelab/lab-website-template">
       Lab Website Template
     </a>
+    {% if page.lang == "zh" %}构建{% endif %}
   </div>
 
   <input
     type="checkbox"
     class="dark-toggle"
-    data-tooltip="Dark mode"
-    aria-label="toggle dark mode"
+    data-tooltip="{% if page.lang == 'zh' %}深色模式{% else %}Dark mode{% endif %}"
+    aria-label="{% if page.lang == 'zh' %}切换深色模式{% else %}toggle dark mode{% endif %}"
     oninput="onDarkToggleChange(event)"
   >
 </footer>

@@ -1,19 +1,25 @@
 - title: IPv6 Fully Responsive Prefixes Service
+  title_zh: IPv6 全响应前缀服务
   subtitle: 
+  subtitle_zh: 
   group: IPv6 Measurement
   image: https://helinhl.github.io/assets/img/dataset_covers/frp-800.webp
   link: https://frpv6.github.io/
   description: On this project we provide an IPv6 Fully Responsive Prefix (FRP) service where we publish the Fully Responsive Prefix list (FRPlist) to interested researchers.
+  description_zh: 我们提供 IPv6 全响应前缀（FRP）服务，向有兴趣的研究者发布全响应前缀列表（FRPlist）。
 
   tags:
     - resource
 
 - title: FRP-watcher
+  title_zh: FRP-watcher
   subtitle: Long-term IPv6 FRP monitoring
+  subtitle_zh: IPv6 FRP 长期监测
   group: IPv6 Measurement
   image: images/projects/frp-watcher.jpg
   link: https://thuname.github.io/FRP-watcher/
   description: FRP-watcher is an open-source tool for long-term monitoring of IPv6 Fully Responsive Prefixes (FRPs). It probes FRPs over ICMPv6, TCP/80, TCP/443, and UDP/53 every day, publishes the collected prefix lists, and provides an interactive explorer of the long-term measurement data.
+  description_zh: FRP-watcher 是一个用于长期监测 IPv6 全响应前缀（FRP）的开源工具。它每天通过 ICMPv6、TCP/80、TCP/443 和 UDP/53 探测 FRP，发布采集到的前缀列表，并提供长期测量数据的交互式浏览器。
 
   tags:
     - tool

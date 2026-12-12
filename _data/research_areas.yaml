@@ -1,19 +1,29 @@
 - id: ipv6-measurement
   name: IPv6 Network Measurement
+  name_zh: IPv6 网络测量
   description: Internet-wide IPv6 active address discovery, fully responsive prefixes (FRPs), subnet and topology measurement, and IPv6 hitlist construction.
+  description_zh: 面向全网的 IPv6 活跃地址发现、全响应前缀（FRP）、子网与拓扑测量，以及 IPv6 hitlist 构建。
 
 - id: programmable-networks
   name: Programmable Networks
+  name_zh: 可编程网络
   description: High-performance network systems built on programmable switches, including layer-7 load balancing, in-network caching, runtime programmability, and network emulation.
+  description_zh: 基于可编程交换机的高性能网络系统，包括七层负载均衡、网内缓存、运行时可编程性与网络仿真。
 
 - id: network-security
   name: Network Security
+  name_zh: 网络安全
   description: IPv6 source address validation, tunnel and extension-header security, covert communication, and measurement-driven security analysis.
+  description_zh: IPv6 源地址验证、隧道与扩展头安全、隐蔽通信，以及测量驱动的安全分析。
 
 - id: cloud-systems
   name: Cloud and Networked Systems
+  name_zh: 云与网络系统
   description: Cloud gateways, video delivery, and collective communication systems for distributed deep learning.
+  description_zh: 云网关、视频传输，以及面向分布式深度学习的集合通信系统。
 
 - id: ai-networks
   name: AI for Networks
+  name_zh: 网络智能
   description: Machine learning and large language models for network measurement, service diagnosis, and IoT device identification.
+  description_zh: 面向网络测量、服务诊断与 IoT 设备识别的机器学习与大语言模型方法。

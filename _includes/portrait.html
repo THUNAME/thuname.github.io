@@ -9,6 +9,19 @@
 
 {% assign type = site.data.types[member.role] %}
 
+{% assign description = member.description %}
+{% if description == nil or description == "" %}
+  {% assign description = type.description %}
+  {% if page.lang == "zh" %}
+    {% assign description = type.description_zh | default: description %}
+  {% endif %}
+{% endif %}
+
+{% assign affiliation = member.affiliation %}
+{% if page.lang == "zh" and affiliation %}
+  {% assign affiliation = site.data.affiliations_zh[affiliation] | default: affiliation %}
+{% endif %}
+
 <div class="portrait-wrapper">
   <a
     {% if page.slug != member.slug %}
@@ -45,15 +58,15 @@
       </span>
     {% endif %}
 
-    {% if member.description or type %}
+    {% if description %}
       <span class="portrait-description">
-        {{ member.description | default: type.description }}
+        {{ description }}
       </span>
     {% endif %}
 
-    {% if member.affiliation %}
+    {% if affiliation %}
       <span class="portrait-affiliation">
-        {{ member.affiliation }}
+        {{ affiliation }}
       </span>
     {% endif %}
   </a>

@@ -1,5 +1,6 @@
 ---
 title: Projects
+lang: en
 nav:
   order: 2
   tooltip: Software, datasets, and more

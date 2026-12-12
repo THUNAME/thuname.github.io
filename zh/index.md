@@ -5,18 +5,6 @@ lang: zh
 
 <!-- 新闻列表请与根目录 index.md 保持同步 -->
 
-<div style="text-align: right;">
-
-{%
-  include button.html
-  link="/"
-  text="English"
-  icon="fa-solid fa-language"
-  style="bare"
-%}
-
-</div>
-
 # THUNAME 最新动态
 
 [12/2026] 论文 Ferreting Beyond the Seed Distribution: Thorough IPv6 Active Address Discovery 被 INFOCOM'27 录用。
@@ -84,7 +72,7 @@ THUNAME 全称为 **Tsinghua University Network Architecture and Measurement Gro
 
 {%
   include button.html
-  link="team"
+  link="/zh/team/"
   text="了解我们的团队"
   icon="fa-solid fa-arrow-right"
   flip=true
@@ -96,7 +84,7 @@ THUNAME 全称为 **Tsinghua University Network Architecture and Measurement Gro
 {%
   include feature.html
   image="images/members.jpg"
-  link="team"
+  link="/zh/team/"
   title="我们的团队"
   flip=true
   style="bare"
@@ -109,7 +97,7 @@ THUNAME 全称为 **Tsinghua University Network Architecture and Measurement Gro
 
 {%
   include button.html
-  link="research"
+  link="/zh/research/"
   text="查看论文发表"
   icon="fa-solid fa-arrow-right"
   flip=true
@@ -121,7 +109,7 @@ THUNAME 全称为 **Tsinghua University Network Architecture and Measurement Gro
 {%
   include feature.html
   image="images/publications-collage-purple.jpg"
-  link="research"
+  link="/zh/research/"
   title="论文发表"
   text=text
 %}

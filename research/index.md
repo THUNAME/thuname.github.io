@@ -1,5 +1,6 @@
 ---
 title: Research
+lang: en
 nav:
   order: 1
   tooltip: Published works
@@ -7,7 +8,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
-目前团队主要研究方向包括：网络空间测绘、互联网体系结构、可编程网络、高性能计算等。研究成果发表在SIGCOMM、USENIX ATC、USENIX Security、NSDI、ToN、TMC、INFOCOM、TPDS、NDSS、Computer Networks、ICNP等国际顶级期刊/会议。
+Our research focuses on cyberspace mapping, Internet architecture, programmable networks, and high-performance computing. Our results have been published in SIGCOMM, USENIX ATC, USENIX Security, NSDI, ToN, TMC, INFOCOM, TPDS, NDSS, Computer Networks, ICNP, and other top journals and conferences.
 
 <nav class="research-nav">
 {% for area in site.data.research_areas %}

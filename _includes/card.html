@@ -1,22 +1,31 @@
+{% assign title = include.title %}
+{% assign subtitle = include.subtitle %}
+{% assign description = include.description %}
+{% if page.lang == "zh" %}
+  {% assign title = include.title_zh | default: title %}
+  {% assign subtitle = include.subtitle_zh | default: subtitle %}
+  {% assign description = include.description_zh | default: description %}
+{% endif %}
+
 {{ " " }}
 <div class="card" data-style="{{ include.style }}">
   <a
     {% if include.link %}
       href="{{ include.link | relative_url | uri_escape }}"
     {% endif %}
-    aria-label="{{ include.title | default: "card link" | regex_strip }}"
+    aria-label="{{ title | default: "card link" | regex_strip }}"
     class="card-image"
   >
     <img
       src="{{ include.image | relative_url | uri_escape }}"
-      alt="{{ include.title | default: "card image" | regex_strip }}"
+      alt="{{ title | default: "card image" | regex_strip }}"
       loading="lazy"
       {% include fallback.html %}
     >
   </a>
 
   <div class="card-text">
-    {% if include.title %}
+    {% if title %}
       <a
         {% if include.link %}
           href="{{ include.link | relative_url | uri_escape }}"
@@ -26,17 +35,17 @@
         {% endif %}
         class="card-title"
       >
-        {{ include.title }}
+        {{ title }}
     </a>
     {% endif %}
 
-    {% if include.subtitle %}
-      <span class="card-subtitle">{{ include.subtitle }}</span>
+    {% if subtitle %}
+      <span class="card-subtitle">{{ subtitle }}</span>
     {% endif %}
 
-    {% if include.description %}
+    {% if description %}
       <p>
-        {{ include.description | markdownify | remove: "<p>" | remove: "</p>" }}
+        {{ description | markdownify | remove: "<p>" | remove: "</p>" }}
       </p>
     {% endif %}
 
