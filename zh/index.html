@@ -387,8 +387,11 @@
 
 
 
-<header class="background" style="--image: url('/images/background-insc.jpg')">
-  <a href="/" class="home">
+
+
+
+<header class="background" style="--image: url('/images/background-insc.jpg')" data-big>
+  <a href="/zh/" class="home">
     
       <span class="logo">
         
@@ -400,7 +403,7 @@
       </span>
     
     
-      <span class="title-text" data-tooltip="Home">
+      <span class="title-text" data-tooltip="首页">
         
           <span class="title">THUNAME</span>
         
@@ -409,30 +412,45 @@
     
   </a>
 
-  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+  <input class="nav-toggle" type="checkbox" aria-label="显示/隐藏导航">
 
   <nav>
     
     
       
-        <a href="/research/" data-tooltip="Published works">
-          Research
+        <a href="/zh/research/" data-tooltip="论文发表">
+          研究
         </a>
       
     
       
-        <a href="/projects/" data-tooltip="Software, datasets, and more">
-          Projects
+    
+      
+        <a href="/zh/projects/" data-tooltip="软件、数据集等">
+          项目
         </a>
       
     
       
-        <a href="/team/" data-tooltip="About our team">
-          Team
+    
+      
+        <a href="/zh/team/" data-tooltip="课题组成员">
+          团队
         </a>
+      
+    
       
     
   </nav>
+
+  
+  
+  
+    <a class="lang-switch" href="/" data-tooltip="View this page in English">
+      <i class="icon fa-solid fa-language"></i>
+      <span>English</span>
+    </a>
+  
 </header>
 
     <main>
@@ -454,25 +472,6 @@
 
   <section class="background" data-size="page">
     <!-- 新闻列表请与根目录 index.md 保持同步 -->
-
-<div style="text-align: right;">
-
-
-
-
-
-  <div class="button-wrapper">
-    <a class="button" href="/" data-style="bare" aria-label="fa-solid fa-language">
-      <i class="icon fa-solid fa-language"></i>
-      
-        <span>English</span>
-      
-    </a>
-  </div>
-
-
-
-</div>
 
 <h1 id="thuname-最新动态">THUNAME 最新动态</h1>
 
@@ -544,7 +543,7 @@
 <h2 id="团队简介">团队简介</h2>
 
 <div class="feature" data-flip="">
-  <a href="/team" class="feature-image" aria-label="我们的团队">
+  <a href="/zh/team/" class="feature-image" aria-label="我们的团队">
     <img src="/images/members.jpg" loading="lazy" alt="我们的团队" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
   </a>
   <div class="feature-text">
@@ -557,7 +556,7 @@
 <p>THUNAME 全称为 <strong>Tsinghua University Network Architecture and Measurement Group</strong>，即清华大学网络体系结构与测量研究组。</p>
 
 <div class="button-wrapper">
-    <a class="button" href="/team" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
+    <a class="button" href="/zh/team/" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
       <i class="icon fa-solid fa-arrow-right"></i>
       
         <span>了解我们的团队</span>
@@ -570,7 +569,7 @@
 </div>
 
 <div class="feature">
-  <a href="/research" class="feature-image" aria-label="论文发表">
+  <a href="/zh/research/" class="feature-image" aria-label="论文发表">
     <img src="/images/publications-collage-purple.jpg" loading="lazy" alt="论文发表" onerror="this.src = '/images/fallback.svg'; this.onerror = null;">
   </a>
   <div class="feature-text">
@@ -581,7 +580,7 @@
 <p>目前团队主要研究方向包括：网络空间测绘、互联网体系结构、可编程网络、高性能计算等。研究成果发表在 SIGCOMM、USENIX ATC、USENIX Security、NSDI、ToN、TMC、INFOCOM、TPDS、NDSS、Computer Networks、ICNP 等国际顶级期刊/会议。</p>
 
 <div class="button-wrapper">
-    <a class="button" href="/research" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
+    <a class="button" href="/zh/research/" data-style="bare" data-flip="" aria-label="fa-solid fa-arrow-right">
       <i class="icon fa-solid fa-arrow-right"></i>
       
         <span>查看论文发表</span>
@@ -703,13 +702,14 @@
   <div>
     © 2026
     THUNAME
-      |   Built with
+      |   基于
     <a href="https://github.com/greenelab/lab-website-template">
       Lab Website Template
     </a>
+    构建
   </div>
 
-  <input type="checkbox" class="dark-toggle" data-tooltip="Dark mode" aria-label="toggle dark mode" oninput="onDarkToggleChange(event)">
+  <input type="checkbox" class="dark-toggle" data-tooltip="深色模式" aria-label="切换深色模式" oninput="onDarkToggleChange(event)">
 </footer>
 
   </body>
