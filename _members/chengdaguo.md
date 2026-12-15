@@ -1,11 +1,10 @@
 ---
 name: Daguo Cheng
 image: 
-role: postdoc
-alumni: true
+role: alumni
 affiliation: Tsinghua University
-description: Shuimu Scholar Postdoctoral Researcher
-description_zh: 水木学者博士后
+destination: Tsinghua University
+destination_zh: 清华大学
 internship: Alibaba
 internship_zh: 阿里
 aliases:
