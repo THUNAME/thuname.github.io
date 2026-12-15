@@ -30,6 +30,11 @@
   {% assign internship = member.internship_zh %}
 {% endif %}
 
+{% assign destination = member.destination %}
+{% if page.lang == "zh" and member.destination_zh %}
+  {% assign destination = member.destination_zh %}
+{% endif %}
+
 <div class="portrait-wrapper">
   <a
     {% if page.slug != member.slug %}
@@ -78,9 +83,15 @@
       </span>
     {% endif %}
 
+    {% if destination %}
+      <span class="portrait-destination">
+        {% if page.lang == "zh" %}去向：{% else %}Destination: {% endif %}{{ destination }}
+      </span>
+    {% endif %}
+
     {% if internship %}
-      <span class="portrait-affiliation">
-        {{ internship }}
+      <span class="portrait-internship">
+        {% if page.lang == "zh" %}实习：{% else %}Internship: {% endif %}{{ internship }}
       </span>
     {% endif %}
   </a>

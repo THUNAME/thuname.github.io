@@ -3,8 +3,8 @@ name: Jiasheng Zhou
 image: images/zhoujiasheng.jpg
 role: masters2024
 affiliation: Tsinghua University
-internship: Alibaba Intern
-internship_zh: 阿里实习生
+internship: Alibaba
+internship_zh: 阿里
 aliases:
   - J. Zhou
   - Jiasheng Zhou

@@ -2,7 +2,9 @@
 name: Peng Kuang
 image: 
 role: alumni
-affiliation: Tencent
+affiliation: Tsinghua University
+destination: Tencent
+destination_zh: 腾讯
 aliases:
   - P. Kuang
   - Peng Kuang

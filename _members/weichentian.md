@@ -3,8 +3,8 @@ name: Chentian Wei
 image: images/weichentian.jpg
 role: PhD2024
 affiliation: Tsinghua University
-internship: Alibaba Intern
-internship_zh: 阿里实习生
+internship: Alibaba
+internship_zh: 阿里
 aliases:
   - C. Wei
   - Chentian Wei

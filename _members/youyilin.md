@@ -2,7 +2,9 @@
 name: Yilin You
 image: 
 role: alumni
-affiliation: Huawei 2012 Lab
+affiliation: Tsinghua University
+destination: Huawei 2012 Lab
+destination_zh: 华为2012实验室
 aliases:
   - Y. You
   - Yilin You

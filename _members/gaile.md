@@ -3,6 +3,8 @@ name: Le Gai
 image: images/gaile.png
 role: PhD2025
 affiliation: Tsinghua University
+internship: Ant Group / Alibaba AGI Lab
+internship_zh: 蚂蚁集团 / 阿里AGI实验室
 aliases:
   - L. Gai
   - Le Gai

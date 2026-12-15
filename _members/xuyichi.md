@@ -2,7 +2,9 @@
 name: Yichi Xu
 image: 
 role: alumni
-affiliation: Alibaba Cloud
+affiliation: Tsinghua University
+destination: Alibaba Cloud
+destination_zh: 阿里云
 aliases:
   - Y. Xu
   - Yichi Xu

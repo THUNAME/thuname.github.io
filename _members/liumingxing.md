@@ -2,7 +2,9 @@
 name: Mingxing Liu
 image: 
 role: alumni
-affiliation: DeepSeek
+affiliation: Tsinghua University
+destination: DeepSeek
+destination_zh: DeepSeek
 aliases:
   - M. Liu
   - Mingxing Liu

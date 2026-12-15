@@ -2,7 +2,9 @@
 name: Yihao Jia
 image: 
 role: alumni
-affiliation: Huawei
+affiliation: Tsinghua University
+destination: Huawei
+destination_zh: 华为
 aliases:
   - Y. Jia
   - Yihao Jia

@@ -5,8 +5,8 @@ role: postdoc
 affiliation: Tsinghua University
 description: Shuimu Scholar Postdoctoral Researcher
 description_zh: 水木学者博士后
-internship: Alibaba Intern
-internship_zh: 阿里实习生
+internship: Alibaba
+internship_zh: 阿里
 aliases:
   - D. Cheng
   - Daguo Cheng

@@ -3,8 +3,8 @@ name: Yifan Yang
 image: images/yangyifan.jpg
 role: PhD2023
 affiliation: Tsinghua University
-internship: Alibaba Intern
-internship_zh: 阿里实习生
+internship: Alibaba
+internship_zh: 阿里
 aliases:
   - Y. Yang
   - Yifan Yang

@@ -2,7 +2,9 @@
 name: Jianhao Yan
 image: 
 role: alumni
-affiliation: StepFun Research
+affiliation: Tsinghua University
+destination: StepFun Research
+destination_zh: 阶跃星辰
 aliases:
   - J. Yan
   - Jianhao Yan

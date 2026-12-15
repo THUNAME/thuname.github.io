@@ -2,7 +2,9 @@
 name: Fenglu Zhang
 image: 
 role: alumni
-affiliation: China Telecom
+affiliation: Tsinghua University
+destination: China Telecom
+destination_zh: 中国电信
 aliases:
   - F. Zhang
   - Fenglu Zhang

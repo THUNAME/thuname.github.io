@@ -2,7 +2,9 @@
 name: Zhaoan Wang
 image: images/wangzhaoan.jpg
 role: alumni
-affiliation: Huawei Data Communication
+affiliation: Tsinghua University
+destination: Huawei Data Communication
+destination_zh: 华为数通
 aliases:
   - Z. Wang
   - Zhaoan Wang

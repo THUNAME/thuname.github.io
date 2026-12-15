@@ -2,7 +2,9 @@
 name: Yuan Li
 image: 
 role: alumni
-affiliation: Zhongguancun Laboratory
+affiliation: Tsinghua University
+destination: Zhongguancun Laboratory
+destination_zh: 中关村实验室
 aliases:
   - Y. Li
   - Yuan Li

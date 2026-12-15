@@ -2,7 +2,9 @@
 name: Jiahao Bu
 image: 
 role: alumni
-affiliation: Meituan
+affiliation: Tsinghua University
+destination: Meituan
+destination_zh: 美团
 aliases:
   - J. Bu
   - Jiahao Bu

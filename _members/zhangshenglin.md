@@ -3,6 +3,8 @@ name: Shenglin Zhang
 image: 
 role: alumni
 affiliation: Nankai University
+destination: Professor at Nankai University
+destination_zh: 南开大学教授
 aliases:
   - S. Zhang
   - Shenglin Zhang

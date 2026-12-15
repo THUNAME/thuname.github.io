@@ -2,7 +2,9 @@
 name: Weibin Meng
 image: 
 role: alumni
-affiliation: Huawei (Genius Youth)
+affiliation: Tsinghua University
+destination: Huawei (Genius Youth)
+destination_zh: 华为天才少年
 aliases:
   - W. Meng
   - Weibin Meng

@@ -3,8 +3,8 @@ name: Zixuan Xie
 image: images/xiezixuan.png
 role: masters2027
 affiliation: Tsinghua University
-internship: Alibaba Intern
-internship_zh: 阿里实习生
+internship: Alibaba
+internship_zh: 阿里
 aliases:
   - Z. Xie
   - Zixuan Xie
