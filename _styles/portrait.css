@@ -82,8 +82,31 @@
   font-weight: var(--semi-bold);
 }
 
+.portrait-destination,
+.portrait-internship {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--background);
+  font-size: 0.82rem;
+  font-weight: var(--semi-bold);
+  line-height: 1.4;
+  text-align: center;
+}
+
+.portrait-internship {
+  background: var(--secondary);
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
 .portrait[data-style=tiny] .portrait-description,
-.portrait[data-style=tiny] .portrait-affiliation {
+.portrait[data-style=tiny] .portrait-affiliation,
+.portrait[data-style=tiny] .portrait-destination,
+.portrait[data-style=tiny] .portrait-internship {
   display: none;
 }
 
