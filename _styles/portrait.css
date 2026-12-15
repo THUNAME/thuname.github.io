@@ -83,6 +83,7 @@
 }
 
 .portrait-destination,
+.portrait-talent-program,
 .portrait-internship {
   display: inline-block;
   max-width: 100%;
@@ -97,6 +98,12 @@
   text-align: center;
 }
 
+.portrait-talent-program {
+  background: var(--background-alt);
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
 .portrait-internship {
   background: var(--secondary);
   color: var(--primary);
@@ -106,6 +113,7 @@
 .portrait[data-style=tiny] .portrait-description,
 .portrait[data-style=tiny] .portrait-affiliation,
 .portrait[data-style=tiny] .portrait-destination,
+.portrait[data-style=tiny] .portrait-talent-program,
 .portrait[data-style=tiny] .portrait-internship {
   display: none;
 }
