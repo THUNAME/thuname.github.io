@@ -2,7 +2,7 @@
 name: Jiahao Bu
 image: 
 role: alumni
-affiliation: Tsinghua University
+affiliation: Meituan
 aliases:
   - J. Bu
   - Jiahao Bu
@@ -10,7 +10,7 @@ links:
   home-page: https://netman.aiops.org/people/jiahao-bu/
 ---
 
-I am a master's graduate of the Department of Computer Science and Technology and the Institute for Network Sciences and Cyberspace, Tsinghua University, advised by Prof. Dan Pei and Prof. Ying Liu. I was a member of the Network Architecture and Measurement Group (THUNAME). I received my B.S. in Electronic Engineering from Tsinghua University in 2016. My research interests include log analysis, KPI anomaly detection, and AIOps.
+I am a master's graduate of the Department of Computer Science and Technology and the Institute for Network Sciences and Cyberspace, Tsinghua University, advised by Prof. Dan Pei and Prof. Ying Liu. I was a member of the Network Architecture and Measurement Group (THUNAME). I received my B.S. in Electronic Engineering from Tsinghua University in 2016. I am currently at Meituan. My research interests include log analysis, KPI anomaly detection, and AIOps.
 
 ### Publications
 

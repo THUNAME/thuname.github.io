@@ -2,13 +2,13 @@
 name: Yihao Jia
 image: 
 role: alumni
-affiliation: Tsinghua University
+affiliation: Huawei
 aliases:
   - Y. Jia
   - Yihao Jia
 ---
 
-I am a graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, and a former member of the Network Architecture and Measurement Group (THUNAME).
+I am a graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, and a former member of the Network Architecture and Measurement Group (THUNAME). I am currently a Senior Researcher at Huawei.
 
 ### Publications
 

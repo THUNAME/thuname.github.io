@@ -2,13 +2,13 @@
 name: Jianhao Yan
 image: 
 role: alumni
-affiliation: Tsinghua University
+affiliation: StepFun Research
 aliases:
   - J. Yan
   - Jianhao Yan
 ---
 
-I am a graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, and a former member of the Network Architecture and Measurement Group (THUNAME).
+I am a graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, and a former member of the Network Architecture and Measurement Group (THUNAME). I am currently a researcher at StepFun Research.
 
 ### Publications
 
