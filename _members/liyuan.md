@@ -2,7 +2,7 @@
 name: Yuan Li
 image: 
 role: alumni
-affiliation: Tsinghua University
+affiliation: Zhongguancun Laboratory
 aliases:
   - Y. Li
   - Yuan Li
@@ -10,7 +10,7 @@ links:
   home-page: https://netsec.ccert.edu.cn/chs/people/lydora18
 ---
 
-I am a Ph.D. graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, and a former member of the Network Architecture and Measurement Group (THUNAME). My research interests include software security, systems security, and hardware-assisted security.
+I am a Ph.D. graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, and a former member of the Network Architecture and Measurement Group (THUNAME). I am currently at Zhongguancun Laboratory. My research interests include software security, systems security, and hardware-assisted security.
 
 ### Publications
 

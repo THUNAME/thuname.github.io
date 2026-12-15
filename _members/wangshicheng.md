@@ -2,7 +2,7 @@
 name: Shicheng Wang
 image: 
 role: alumni
-affiliation: Tsinghua University
+affiliation: Huawei 2012 Lab
 aliases:
   - S. Wang
   - Shicheng Wang
@@ -10,7 +10,7 @@ links:
   google-scholar: RXoJGMQAAAAJ
 ---
 
-I am a graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, and a former member of the Network Architecture and Measurement Group (THUNAME). My research interests include programmable networks, RDMA networks, and network security.
+I am a graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, and a former member of the Network Architecture and Measurement Group (THUNAME). I am currently at Huawei 2012 Lab. My research interests include programmable networks, RDMA networks, and network security.
 
 ### Publications
 

@@ -10,6 +10,9 @@
 {% assign type = site.data.types[member.role] %}
 
 {% assign description = member.description %}
+{% if page.lang == "zh" and member.description_zh %}
+  {% assign description = member.description_zh %}
+{% endif %}
 {% if description == nil or description == "" %}
   {% assign description = type.description %}
   {% if page.lang == "zh" %}

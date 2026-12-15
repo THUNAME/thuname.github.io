@@ -2,7 +2,7 @@
 name: Zhaoan Wang
 image: images/wangzhaoan.jpg
 role: alumni
-affiliation: Tsinghua University
+affiliation: Huawei Data Communication
 aliases:
   - Z. Wang
   - Zhaoan Wang
@@ -12,7 +12,7 @@ links:
   github: lgwza
 ---
 
-I am a master's graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University.
+I am a master's graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University. I am currently at Huawei's Data Communication Product Line.
 
 ### Conference papers
 

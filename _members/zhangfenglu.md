@@ -2,7 +2,7 @@
 name: Fenglu Zhang
 image: 
 role: alumni
-affiliation: Tsinghua University
+affiliation: China Telecom
 aliases:
   - F. Zhang
   - Fenglu Zhang
@@ -11,7 +11,7 @@ links:
   github: zhangshanfen9
 ---
 
-I received my Ph.D. from the Institute for Network Sciences and Cyberspace, Tsinghua University in 2025. I was a member of the Network Architecture and Measurement Group (THUNAME). My research interests include Internet infrastructure, Internet protocols, Internet measurement, and AI-driven software testing.
+I received my Ph.D. from the Institute for Network Sciences and Cyberspace, Tsinghua University in 2025. I was a member of the Network Architecture and Measurement Group (THUNAME). I am currently at China Telecom. My research interests include Internet infrastructure, Internet protocols, Internet measurement, and AI-driven software testing.
 
 ### Publications
 

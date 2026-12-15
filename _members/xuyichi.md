@@ -2,13 +2,13 @@
 name: Yichi Xu
 image: 
 role: alumni
-affiliation: Tsinghua University
+affiliation: Alibaba Cloud
 aliases:
   - Y. Xu
   - Yichi Xu
 ---
 
-I received my master's degree from the Institute for Network Sciences and Cyberspace, Tsinghua University, and was a member of the Network Architecture and Measurement Group (THUNAME). My research interests include programmable networks and collective communication.
+I received my master's degree from the Institute for Network Sciences and Cyberspace, Tsinghua University, and was a member of the Network Architecture and Measurement Group (THUNAME). I am currently at Alibaba Cloud. My research interests include programmable networks and collective communication.
 
 ### Publications
 

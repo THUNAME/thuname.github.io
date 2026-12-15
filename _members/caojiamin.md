@@ -2,13 +2,13 @@
 name: Jiamin Cao
 image: 
 role: alumni
-affiliation: Tsinghua University
+affiliation: Alibaba Cloud (PI Department)
 aliases:
   - J. Cao
   - Jiamin Cao
 ---
 
-I am a graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, and a former member of the Network Architecture and Measurement Group (THUNAME).
+I am a graduate of the Institute for Network Sciences and Cyberspace, Tsinghua University, and a former member of the Network Architecture and Measurement Group (THUNAME). I am currently at Alibaba Cloud's PI Department and a member of the Alibaba Star program.
 
 ### Publications
 
