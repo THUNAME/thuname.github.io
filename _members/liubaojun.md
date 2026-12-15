@@ -3,8 +3,8 @@ name: Baojun Liu
 image: 
 role: alumni
 affiliation: Tsinghua University
-destination: Associate Professor at Tsinghua University
-destination_zh: 清华大学副教授
+destination: Tsinghua University
+destination_zh: 清华大学
 aliases:
   - B. Liu
   - Baojun Liu

@@ -86,6 +86,7 @@
 }
 
 .portrait-destination,
+.portrait-talent-program,
 .portrait-internship {
   display: inline-block;
   max-width: 100%;
@@ -100,6 +101,12 @@
   text-align: center;
 }
 
+.portrait-talent-program {
+  background: var(--background-alt);
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
 .portrait-internship {
   background: var(--secondary);
   color: var(--primary);
@@ -110,6 +117,7 @@
   .portrait-description,
   .portrait-affiliation,
   .portrait-destination,
+  .portrait-talent-program,
   .portrait-internship {
     display: none;
   }

@@ -3,8 +3,10 @@ name: Weibin Meng
 image: 
 role: alumni
 affiliation: Tsinghua University
-destination: Huawei (Genius Youth)
-destination_zh: 华为天才少年
+destination: Huawei Data Communication
+destination_zh: 华为数通
+talent_program: Genius Youth
+talent_program_zh: 天才少年
 aliases:
   - W. Meng
   - Weibin Meng
@@ -12,7 +14,7 @@ links:
   home-page: https://netman.aiops.org/people/weibinmeng/
 ---
 
-I am a Ph.D. graduate of the Department of Computer Science and Technology and the Institute for Network Sciences and Cyberspace, Tsinghua University, where I was advised by Prof. Dan Pei and Prof. Ying Liu. I was a member of the Network Architecture and Measurement Group (THUNAME), and I am currently at Huawei as a member of the Genius Youth program. My research focuses on log analysis, anomaly detection, and AIOps.
+I am a Ph.D. graduate of the Department of Computer Science and Technology and the Institute for Network Sciences and Cyberspace, Tsinghua University, where I was advised by Prof. Dan Pei and Prof. Ying Liu. I was a member of the Network Architecture and Measurement Group (THUNAME), and I am currently at Huawei Data Communication as a member of the Genius Youth program. My research focuses on log analysis, anomaly detection, and AIOps.
 
 ### Publications
 

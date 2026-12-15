@@ -35,6 +35,11 @@
   {% assign destination = member.destination_zh %}
 {% endif %}
 
+{% assign talent_program = member.talent_program %}
+{% if page.lang == "zh" and member.talent_program_zh %}
+  {% assign talent_program = member.talent_program_zh %}
+{% endif %}
+
 <div class="portrait-wrapper">
   <a
     {% if page.slug != member.slug %}
@@ -77,7 +82,7 @@
       </span>
     {% endif %}
 
-    {% if affiliation %}
+    {% if affiliation and affiliation != destination %}
       <span class="portrait-affiliation">
         {{ affiliation }}
       </span>
@@ -86,6 +91,12 @@
     {% if destination %}
       <span class="portrait-destination">
         {% if page.lang == "zh" %}去向：{% else %}Destination: {% endif %}{{ destination }}
+      </span>
+    {% endif %}
+
+    {% if talent_program %}
+      <span class="portrait-talent-program">
+        {% if page.lang == "zh" %}人才计划：{% else %}Talent Program: {% endif %}{{ talent_program }}
       </span>
     {% endif %}
 

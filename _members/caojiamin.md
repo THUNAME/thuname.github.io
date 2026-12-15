@@ -3,8 +3,10 @@ name: Jiamin Cao
 image: 
 role: alumni
 affiliation: Tsinghua University
-destination: "Alibaba Cloud (PI Department) · Alibaba Star"
-destination_zh: "阿里云PI部门 · 阿里星"
+destination: Alibaba Cloud (PI Department)
+destination_zh: 阿里云PI部门
+talent_program: Alibaba Star
+talent_program_zh: 阿里星
 aliases:
   - J. Cao
   - Jiamin Cao
