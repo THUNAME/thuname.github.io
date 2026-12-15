@@ -14,7 +14,7 @@ links:
   github: Sirius-sxy
 ---
 
-I am currently a 3rd-year Ph.D. candidate at the [Institute of Network Science and Cyberspace](https://www.insc.tsinghua.edu.cn/) at [Tsinghua University](https://www.tsinghua.edu.cn/), advised by [Prof. Ying Liu](https://www.insc.tsinghua.edu.cn/info/1157/2456.htm). I received my bachelor's degree from the [Department of Automation](https://www.au.tsinghua.edu.cn/), Tsinghua University, in 2024. My current research interests include **programmable networks** and **large language models**.
+I am currently a 3rd-year Ph.D. candidate at the [Institute of Network Science and Cyberspace](https://www.insc.tsinghua.edu.cn/) at [Tsinghua University](https://www.tsinghua.edu.cn/), advised by [Prof. Ying Liu](https://www.insc.tsinghua.edu.cn/info/1157/2456.htm). I received my bachelor's degree from the [Department of Automation](https://www.au.tsinghua.edu.cn/), Tsinghua University, in 2024. My current research topics include **traffic scheduling**, **load balancing**, and **LLM inference**.
 
 [Curriculum Vitae](https://sirius-sxy.github.io/cv/) · [中文主页](https://sirius-sxy.github.io/zh/)
 
@@ -37,9 +37,9 @@ I am currently a 3rd-year Ph.D. candidate at the [Institute of Network Science a
   Yifan Yang, Jiamin Cao, Jiaqi Gao, Shangfeng Shi, **Xiaoyi Shi**, Jiasheng Zhou, Lin He, Ying Liu, Dennis Cai, and Ennan Zhai \
   _USENIX NSDI 2027_ — **Accepted, to appear**
 
-* [HybridCache: A General-Purpose Hybrid Key-Value Caching Architecture in Programmable Switches](https://sirius-sxy.github.io/publication/HybridCache) \
+* [HybridCache: A General-Purpose Hybrid Key-Value Caching Architecture in Programmable Switches](https://ieeexplore.ieee.org/document/11782947) \
   Jiasheng Zhou, **Xiaoyi Shi**, Yifan Yang, Ying Liu, Lin He, Rongbang Wu, and Jinlong E \
-  _IEEE ICNP 2026_ — **Accepted, to appear**
+  _IEEE ICNP 2026_
 
 * [Lightning in the Dark: Uncovering Global IPv6 Router Interfaces and Their Security Implications](https://ieeexplore.ieee.org/abstract/document/11192454) \
   Jiasheng Zhou, Ying Liu, Lin He, **Xiaoyi Shi**, Yifan Yang, Chentian Wei, Daguo Cheng, Wenwen Gong, and Jiahai Yang \

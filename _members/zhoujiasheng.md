@@ -3,6 +3,8 @@ name: Jiasheng Zhou
 image: images/zhoujiasheng.jpg
 role: masters2024
 affiliation: Tsinghua University
+internship: Alibaba Intern
+internship_zh: 阿里实习生
 aliases:
   - J. Zhou
   - Jiasheng Zhou
@@ -11,7 +13,7 @@ links:
   orcid: 0009-0009-5310-3920
 ---
 
-I am currently a 3rd-year master's student at the Institute for Network Sciences and Cyberspace, Tsinghua University, advised by Prof. Ying Liu. I received my bachelor's degree from the Department of Computer Science, Fuzhou University. My current research topics include programmable networks and network measurement.
+I am currently a 3rd-year master's student at the Institute for Network Sciences and Cyberspace, Tsinghua University, advised by Prof. Ying Liu. I received my bachelor's degree from the Department of Computer Science, Fuzhou University. I am currently a research intern at Alibaba. My current research topics include programmable networks and network measurement.
 
 ### Publications
 

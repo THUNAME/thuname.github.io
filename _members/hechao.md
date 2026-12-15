@@ -3,6 +3,8 @@ name: Chao He
 image: images/hechao.jpg
 role: PhD2026
 affiliation: Tsinghua University
+internship: Alibaba Intern
+internship_zh: 阿里实习生
 aliases:
   - C. He
   - Chao He
@@ -14,7 +16,7 @@ links:
 
 ### New Ph.D. Node Joined the Network 🌱
 
-I am He Chao, a new Ph.D. student at the Institute for Network Sciences and Cyberspace (INSC), **[Tsinghua University](https://www.tsinghua.edu.cn/)**. I am just beginning my research journey, with curiosity, enthusiasm, and a hope to enjoy the process along the way.
+I am He Chao, a new Ph.D. student at the Institute for Network Sciences and Cyberspace (INSC), **[Tsinghua University](https://www.tsinghua.edu.cn/)**. I am just beginning my research journey, with curiosity, enthusiasm, and a hope to enjoy the process along the way. I am currently a research intern at Alibaba.
 
 I am a member of the [Network Architecture and Measurement Group](https://thuname.github.io/lab-website/), advised by **Associate Research Professor [Lin He](https://helinhl.github.io/)** and under the leadership of **Prof. [Ying Liu](https://www.insc.tsinghua.edu.cn/info/1157/2456.htm)**.
 

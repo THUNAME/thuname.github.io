@@ -3,6 +3,8 @@ name: Yifan Yang
 image: images/yangyifan.jpg
 role: PhD2023
 affiliation: Tsinghua University
+internship: Alibaba Intern
+internship_zh: 阿里实习生
 aliases:
   - Y. Yang
   - Yifan Yang
@@ -13,9 +15,9 @@ links:
 ---
 
 I am Yifan Yang, a fourth-year Ph.D. student at the Institute for
-Network Science and Cyberspace, Tsinghua University. My research
-interests are programmable data plane and distributed collective
-communication.
+Network Science and Cyberspace, Tsinghua University. I am currently a
+research intern at Alibaba. My research interests are programmable data
+plane and distributed collective communication.
 
 ### Publications
 

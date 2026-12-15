@@ -3,6 +3,8 @@ name: Zixuan Xie
 image: images/xiezixuan.png
 role: masters2027
 affiliation: Tsinghua University
+internship: Alibaba Intern
+internship_zh: 阿里实习生
 aliases:
   - Z. Xie
   - Zixuan Xie
@@ -15,4 +17,4 @@ Hi! I am Zixuan Xie, an incoming master’s student (2027 intake) at the Institu
 
 I am currently pursuing a double degree in Information Security and Law at the College of Cryptology and Cyber Science, Nankai University. I am one of the ten recipients of Nankai University’s 2026 Student of the Year award, selected from among over 36,000 undergraduate and graduate students. I am the only undergraduate recipient in the Research and Innovation category.
 
-My research interests include network measurement, IPv6 address discovery, and Internet architecture. I am also interested in security for AI and AI for security. I am currently exploring Internet-wide active measurement techniques, and I look forward to building practical measurement systems with the group.
+My research interests include network measurement, IPv6 address discovery, and Internet architecture. I am also interested in security for AI and AI for security. I am currently exploring Internet-wide active measurement techniques, and I look forward to building practical measurement systems with the group. I am currently a research intern at Alibaba.

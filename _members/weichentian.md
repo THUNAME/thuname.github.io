@@ -3,6 +3,8 @@ name: Chentian Wei
 image: images/weichentian.jpg
 role: PhD2024
 affiliation: Tsinghua University
+internship: Alibaba Intern
+internship_zh: 阿里实习生
 aliases:
   - C. Wei
   - Chentian Wei
@@ -15,7 +17,7 @@ links:
 
 ### Hi there 👋
 
-I am currently a 3rd-year Ph.D. student at the **Institute for Network Sciences and Cyberspace** at **Tsinghua University**, advised by Prof. Ying Liu. I received my bachelor's degree from the **School of Artificial Intelligence, Xidian University**.
+I am currently a 3rd-year Ph.D. student at the **Institute for Network Sciences and Cyberspace** at **Tsinghua University**, advised by Prof. Ying Liu. I received my bachelor's degree from the **School of Artificial Intelligence, Xidian University**. I am currently a research intern at Alibaba.
 
 ### News
 

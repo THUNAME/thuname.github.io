@@ -25,6 +25,11 @@
   {% assign affiliation = site.data.affiliations_zh[affiliation] | default: affiliation %}
 {% endif %}
 
+{% assign internship = member.internship %}
+{% if page.lang == "zh" and member.internship_zh %}
+  {% assign internship = member.internship_zh %}
+{% endif %}
+
 <div class="portrait-wrapper">
   <a
     {% if page.slug != member.slug %}
@@ -70,6 +75,12 @@
     {% if affiliation %}
       <span class="portrait-affiliation">
         {{ affiliation }}
+      </span>
+    {% endif %}
+
+    {% if internship %}
+      <span class="portrait-affiliation">
+        {{ internship }}
       </span>
     {% endif %}
   </a>
