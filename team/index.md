@@ -44,4 +44,4 @@ THUNAME is led by Prof. Ying Liu and Assoc. Prof. Lin He. The group currently co
 
 ## Alumni
 
-{% include list.html data="members" component="portrait" filter="role == 'alumni'" %}
+{% include list.html data="members" component="portrait" filter="role == 'alumni' or alumni == true" %}

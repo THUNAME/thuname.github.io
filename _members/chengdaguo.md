@@ -2,6 +2,7 @@
 name: Daguo Cheng
 image: 
 role: postdoc
+alumni: true
 affiliation: Tsinghua University
 description: Shuimu Scholar Postdoctoral Researcher
 description_zh: 水木学者博士后

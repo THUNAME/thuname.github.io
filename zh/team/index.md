@@ -44,4 +44,4 @@ nav:
 
 ## 毕业生
 
-{% include list.html data="members" component="portrait" filter="role == 'alumni'" %}
+{% include list.html data="members" component="portrait" filter="role == 'alumni' or alumni == true" %}
