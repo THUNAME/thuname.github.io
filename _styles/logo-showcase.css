@@ -27,7 +27,7 @@
   inset: 4%;
   border-radius: 50%;
   background: radial-gradient(circle at 50% 46%, var(--secondary) 0%, transparent 68%);
-  animation: ls-glow 7s ease-in-out infinite alternate;
+  animation: ls-glow 5.5s ease-in-out infinite;
   pointer-events: none;
 }
 
@@ -39,14 +39,13 @@
   overflow: visible;
   filter: drop-shadow(0 10px 24px rgba(74, 10, 110, 0.16));
   transform-origin: center;
-  animation: ls-breathe 7s ease-in-out infinite;
+  animation: ls-breathe 5.5s ease-in-out infinite;
 }
 
 .ls-layer {
-  animation-duration: 6s;
+  animation-duration: 5.5s;
   animation-timing-function: ease-in-out;
   animation-iteration-count: infinite;
-  animation-direction: alternate;
 }
 
 .ls-t {
@@ -63,14 +62,14 @@
 
 @media (hover: hover) {
   .logo-showcase:hover .ls-t .ls-layer-inner {
-    transform: translate(-5px, -5px);
+    transform: translate(-7px, -7px);
   }
   .logo-showcase:hover .ls-n .ls-layer-inner {
-    transform: translate(5px, 5px);
+    transform: translate(7px, 7px);
   }
 }
 .ls-sheen {
-  animation: ls-sheen-sweep 6.5s ease-in-out infinite;
+  animation: ls-sheen-sweep 5.5s ease-in-out infinite;
 }
 
 .logo-story {
@@ -140,49 +139,49 @@
     transform: scale(1);
   }
   50% {
-    transform: scale(1.018);
+    transform: scale(1.04);
   }
 }
 @keyframes ls-glow {
-  from {
-    transform: scale(0.92);
-    opacity: 0.55;
+  0%, 100% {
+    transform: scale(0.86);
+    opacity: 0.45;
   }
-  to {
-    transform: scale(1.08);
+  50% {
+    transform: scale(1.13);
     opacity: 1;
   }
 }
 @keyframes ls-drift-t {
-  from {
+  0%, 100% {
     transform: translate(0, 0);
   }
-  to {
-    transform: translate(-1.6px, -1.6px);
+  50% {
+    transform: translate(-6px, -6px);
   }
 }
 @keyframes ls-drift-n {
-  from {
+  0%, 100% {
     transform: translate(0, 0);
   }
-  to {
-    transform: translate(1.6px, 1.6px);
+  50% {
+    transform: translate(6px, 6px);
   }
 }
 @keyframes ls-sheen-sweep {
   0% {
-    transform: translateX(70px);
+    transform: translateX(40px);
     opacity: 0;
   }
-  18% {
+  15% {
     opacity: 1;
   }
-  55% {
-    transform: translateX(235px);
+  60% {
+    transform: translateX(230px);
     opacity: 1;
   }
-  70%, 100% {
-    transform: translateX(260px);
+  72%, 100% {
+    transform: translateX(250px);
     opacity: 0;
   }
 }
