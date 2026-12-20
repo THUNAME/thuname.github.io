@@ -29,6 +29,10 @@
 {% assign jpg = "images/logo.jpg" | file_exists %}
 {% assign logo = svg | default: png | default: jpg | default: nil %}
 
+{% assign school_svg = "images/school-logo.svg" | file_exists %}
+{% assign school_png = "images/school-logo.png" | file_exists %}
+{% assign school_logo = school_svg | default: school_png | default: nil %}
+
 <header
   class="background"
   style="--image: url('{{ image | relative_url | uri_escape }}')"
@@ -46,12 +50,24 @@
       aria-label="{{ site.title | xml_escape }} — {{ full_name | xml_escape }}"
     {% endif %}
   >
-    {% if logo %}
-      <span class="logo">
-        {% if svg %}
-          {{ svg | file_read }}
-        {% else %}
-          <img src="{{ logo | relative_url | uri_escape }}" alt="logo">
+    {% if school_logo or logo %}
+      <span class="logos">
+        {% if school_logo %}
+          <span class="logo logo-school">
+            <img
+              src="{{ school_logo | relative_url | uri_escape }}"
+              alt="{% if lang == 'zh' %}清华大学{% else %}Tsinghua University{% endif %}"
+            >
+          </span>
+        {% endif %}
+        {% if logo %}
+          <span class="logo">
+            {% if svg %}
+              {{ svg | file_read }}
+            {% else %}
+              <img src="{{ logo | relative_url | uri_escape }}" alt="THUNAME">
+            {% endif %}
+          </span>
         {% endif %}
       </span>
     {% endif %}
