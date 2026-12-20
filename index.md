@@ -125,3 +125,8 @@ Our research focuses on cyberspace mapping, Internet architecture, programmable 
   text=text
 %}
 
+{% include section.html %}
+
+## Our Logo
+
+{% include logo-showcase.html %}

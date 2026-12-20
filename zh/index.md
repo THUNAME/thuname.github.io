@@ -113,3 +113,9 @@ THUNAME 全称为 **Tsinghua University Network Architecture and Measurement Gro
   title="论文发表"
   text=text
 %}
+
+{% include section.html %}
+
+## 组徽设计
+
+{% include logo-showcase.html %}
