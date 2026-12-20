@@ -27,6 +27,14 @@ header a {
   max-width: 100%;
 }
 
+.logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
 .logo {
   height: 40px;
 }
@@ -34,6 +42,10 @@ header a {
 .logo > * {
   width: unset;
   height: 100%;
+}
+
+.logo img {
+  display: block;
 }
 
 .title-text {
