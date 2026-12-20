@@ -60,6 +60,13 @@ header a {
   display: block;
 }
 
+/* The monogram has ~15% padding inside its viewBox; scale it up so it
+   matches the visual size of the Tsinghua seal at the same box height. */
+.logo-group > * {
+  transform: scale(1.175);
+  transform-origin: center;
+}
+
 .title-text {
   display: flex;
   justify-content: flex-start;
